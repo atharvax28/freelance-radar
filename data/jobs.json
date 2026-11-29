@@ -1,5 +1,134 @@
 [
   {
+    "id": "jobicy-164858",
+    "title": "LLM Engineer — Post-Training (Remote - UK)",
+    "description": "Our Vision &amp; Products EverAI — Building the Future of AI Companionship One of the Top Largest &amp; Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and&hellip;",
+    "link": "https://jobicy.com/jobs/164858-llm-engineer-post-training-remote-uk",
+    "source": "Jobicy",
+    "matched_skills": [
+      "llm"
+    ],
+    "posted_at": "3h ago",
+    "posted_ts": 1795944664000,
+    "budget": "Not specified",
+    "client_country": "Portugal,  UK",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Portugal,  UK",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "jobicy-164835",
+    "title": "LLM Engineer — Post-Training (Remote - Portugal)",
+    "description": "Our Vision &amp; Products EverAI — Building the Future of AI Companionship One of the Top Largest &amp; Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and&hellip;",
+    "link": "https://jobicy.com/jobs/164835-llm-engineer-post-training-remote-portugal",
+    "source": "Jobicy",
+    "matched_skills": [
+      "llm"
+    ],
+    "posted_at": "3h ago",
+    "posted_ts": 1795944533000,
+    "budget": "Not specified",
+    "client_country": "Portugal,  Spain",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Portugal,  Spain",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "jobicy-164831",
+    "title": "LLM Engineer — Post-Training (Remote - Spain)",
+    "description": "Our Vision &amp; Products EverAI — Building the Future of AI Companionship One of the Top Largest &amp; Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and&hellip;",
+    "link": "https://jobicy.com/jobs/164831-llm-engineer-post-training-remote-spain",
+    "source": "Jobicy",
+    "matched_skills": [
+      "llm"
+    ],
+    "posted_at": "3h ago",
+    "posted_ts": 1795944503000,
+    "budget": "Not specified",
+    "client_country": "Spain",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Spain",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-remote-data-scientist-enterprise-analytics-492606",
+    "title": "Data Scientist, Enterprise Analytics",
+    "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered",
+    "link": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-data-scientist-enterprise-analytics-492606",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "python",
+      "sql",
+      "pandas",
+      "numpy",
+      "ci/cd",
+      "xgboost",
+      "scikit-learn",
+      "feature engineering",
+      "mlops",
+      "a/b testing"
+    ],
+    "posted_at": "6h ago",
+    "posted_ts": 1795935323000,
+    "budget": "Not specified",
+    "client_country": "Remote",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-creative-strategist-producer-meta-ads-london-49522",
+    "title": "Creative Strategist & Producer (Meta Ads)",
+    "description": "About NousNous is a household AI agent. It takes over the bills and admin people don't have time for and acts for them: switching energy, buying insurance, cancelling forgotten subscriptions, managing the family calendar. Nearly 250,000 UK households have signed up, and another joins every minute.We think the real valu",
+    "link": "https://www.arbeitnow.co.uk/jobs/companies/nous/creative-strategist-producer-meta-ads-london-49522",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "llm"
+    ],
+    "posted_at": "6h ago",
+    "posted_ts": 1795934426000,
+    "budget": "Not specified",
+    "client_country": "Nous HQ",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Nous HQ",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-account-executive-mid-market-london-344236",
+    "title": "Account Executive - Mid-Market",
+    "description": "We believe that the way people interact with their finances will drastically improve in the next few years. We’re dedicated to empowering this transformation by building the tools and experiences that thousands of developers use to create their own products. Plaid powers the tools millions of people rely on to live a h",
+    "link": "https://www.arbeitnow.co.uk/jobs/companies/plaid/account-executive-mid-market-london-344236",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "c"
+    ],
+    "posted_at": "9h ago",
+    "posted_ts": 1795923804000,
+    "budget": "Not specified",
+    "client_country": "London Office",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "London Office",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
     "id": "arbeitnow-content-writer-b2b-saas-remote-eu-uk-london-134309",
     "title": "Content Writer (B2B SaaS, Remote - EU/UK)",
     "description": "SaaStorm is a fully remote organic growth agency for B2B SaaS, headquartered in London with a team spread across Europe. Since founding in 2024, we've grown to work with SaaS companies from pre-seed through Series C.In 2026, we doubled our revenue and grew our team from 4 to 14 full-time people. Now we're ready for amb",
@@ -453,6 +582,26 @@
     "posted_ts": 1795848012000,
     "budget": "Not specified",
     "client_country": "London",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "rok-1138248",
+    "title": "Virtual Sales Representative - Dermatology - Remote",
+    "description": "Company DescriptionAt EVERSANA, we are proud to be certified as a Great Place to Work across the globe. Weâre fueled by our vision to create a healthier world. How? Our global team of more than 7,000 employees is committed to creating and delivering next-generation commercialization services to the life sciences indu",
+    "link": "https://remoteOK.com/remote-jobs/remote-virtual-sales-representative-dermatology-remote-eversana-1138248",
+    "source": "RemoteOK",
+    "matched_skills": [
+      "outlook"
+    ],
+    "posted_at": "1d ago",
+    "posted_ts": 1795842046000,
+    "budget": "$65000 - $85000 / yr",
+    "client_country": "US Only",
     "status": "Discovered",
     "is_freelance": false,
     "region_locked": false,
