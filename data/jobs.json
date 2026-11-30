@@ -1,5 +1,88 @@
 [
   {
+    "id": "arbeitnow-bioprocess-data-engineer-hamburg-366232",
+    "title": "Bioprocess Data Engineer",
+    "description": "At MicroHarvest, we’re reinventing how the world produces protein — fast, sustainably, and at scale. By harnessing the power of microorganisms, we create nutritious proteins that can be made anywhere, helping solve one of humanity’s biggest challenges: feeding a growing world sustainably.We’re now looking for a Bioproc",
+    "link": "https://www.arbeitnow.com/jobs/companies/microharvest/bioprocess-data-engineer-hamburg-366232",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "python",
+      "sql"
+    ],
+    "posted_at": "4h ago",
+    "posted_ts": 1795991447000,
+    "budget": "Not specified",
+    "client_country": "Hamburg",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-events-marketing-executive-full-time-christchurch-356032",
+    "title": "Events & Marketing Executive (Full-Time)",
+    "description": "About NORQAINNORQAIN is an independent, family-owned Swiss watch brand with a challenger mindset and a passion for mechanical watchmaking, innovation, sport and adventure. As we continue to build our presence in the UK & Ireland, this is an opportunity to join a close-knit, entrepreneurial team and play a hands-on role",
+    "link": "https://www.arbeitnow.co.uk/jobs/companies/montres-norqain-sa/events-marketing-executive-full-time-christchurch-356032",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "outlook"
+    ],
+    "posted_at": "4h ago",
+    "posted_ts": 1795989653000,
+    "budget": "Not specified",
+    "client_country": "Christchurch",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Christchurch",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-cq-engineer-gmp-projects-neuchatel-141817",
+    "title": "C&Q Engineer GMP Projects",
+    "description": "5–6-month assignment | French and English required |Equipment, Utilities and CSV Help deliver pharmaceutical capital projects from construction through qualification. In this on-site assignment, you’ll coordinate C&Q activities for facilities, utilities, production equipment and computerized systems in a GMP environmen",
+    "link": "https://www.arbeitnow.ch/jobs/companies/gloorlang-ag/cq-engineer-gmp-projects-neuchatel-141817",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "c"
+    ],
+    "posted_at": "5h ago",
+    "posted_ts": 1795986041000,
+    "budget": "Not specified",
+    "client_country": "Neuchâtel",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Neuchâtel",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-test-engineer-stallikon-281107",
+    "title": "Test Engineer",
+    "description": "We are looking for a test engineer to develop test procedures, run test campaigns, implement continuous integration testing and develop hardware-in-the-loop (HITL) and software-in-the-loop (SITL) test harnesses for our autonomous drone-in-a-box system. You will write software to implement automated tests and evaluation",
+    "link": "https://www.arbeitnow.ch/jobs/companies/sunflower-labs-gmbh/test-engineer-stallikon-281107",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "python",
+      "c",
+      "c++"
+    ],
+    "posted_at": "6h ago",
+    "posted_ts": 1795984263000,
+    "budget": "Not specified",
+    "client_country": "Stallikon",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Stallikon",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
     "id": "arbeitnow-it-systemadministrator-edingen-neckarhausen-9376",
     "title": "IT-Systemadministrator (m/w/d)",
     "description": "Die TTM GmbH Internationale Spedition ist ein mittelständisches Familienunternehmen mit rund 200 Mitarbeitenden. Seit 1994 organisieren wir nationale und internationale Transporte sowie Logistiklösungen von unseren Standorten in Edingen-Neckarhausen und Landsberg-Queis aus. Zur Betreuung und Weiterentwicklung unserer I",
@@ -471,6 +554,27 @@
     "is_freelance": true,
     "region_locked": true,
     "region_note": "London Office",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "rok-1138339",
+    "title": "Data Analyst - Platform Migration",
+    "description": "Company DescriptionVeremark is a remote-first HR tech scale-up on a mission to help the world trust faster.We started with background and reference checking, pioneering an entirely new approach through Verepass - a blockchain solution which facilitates instant verification by enabling candidates to own, manage, and sha",
+    "link": "https://remoteOK.com/remote-jobs/remote-data-analyst-platform-migration-veremark-1138339",
+    "source": "RemoteOK",
+    "matched_skills": [
+      "sql",
+      "llm"
+    ],
+    "posted_at": "1d ago",
+    "posted_ts": 1795918843000,
+    "budget": "Not specified",
+    "client_country": "UK Only",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "UK Only",
     "link_validated": true,
     "link_status": "DIRECT"
   },
