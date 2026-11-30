@@ -1,5 +1,196 @@
 [
   {
+    "id": "arbeitnow-account-executive-the-netherlands-amsterdam-68872",
+    "title": "Account Executive The Netherlands",
+    "description": "Are you prepared to fuel the growth of an exciting scale-up that's transforming the logistics industry? Do you thrive on building strategic relationships and creating new opportunities and closing complex deals? If so, we might have the perfect opportunity for you!Logistics? Maybe not what you dreamed of as a kid. But ",
+    "link": "https://www.arbeitnow.nl/jobs/companies/peripass/account-executive-the-netherlands-amsterdam-68872",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "c"
+    ],
+    "posted_at": "2h ago",
+    "posted_ts": 1796031100000,
+    "budget": "Not specified",
+    "client_country": "Amsterdam, Noord-Holland, Netherlands",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Amsterdam, Noord-Holland, Netherlands",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-traineeship-data-automation-breda-288577",
+    "title": "Traineeship Data & Automation",
+    "description": "Ben jij de nieuwe Fingerspitzer in spé?Wil jij je graag verder ontwikkelen op het gebied van data, analytics &amp; automation, in de wereld van online marketing? De technische en analytische drijfveren heb je al, nu nog even de nodige basiskennis. Ben je net klaar met je studie, en heb jij de ambitie om door te groeien",
+    "link": "https://www.arbeitnow.nl/jobs/companies/handpicked/traineeship-data-automation-breda-288577",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "python",
+      "sql"
+    ],
+    "posted_at": "2h ago",
+    "posted_ts": 1796031096000,
+    "budget": "Not specified",
+    "client_country": "Breda, Noord-Brabant, Nederland",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Breda, Noord-Brabant, Nederland",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-energy-efficiency-engineer-intern-paris-35698",
+    "title": "Energy Efficiency Engineer Intern",
+    "description": "WHO ARE WE?Smart Impulse is the story of a graduation project that turned into an ambitious and committed entrepreneurial adventure!In 2011, Charles and Henri, our two founders, took on the challenge of revolutionising energy management in buildings.We design and develop next-generation electrical measurement solutions",
+    "link": "https://www.arbeitnow.fr/jobs/companies/smart-impulse/energy-efficiency-engineer-intern-paris-35698",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "algorithms"
+    ],
+    "posted_at": "2h ago",
+    "posted_ts": 1796031051000,
+    "budget": "Not specified",
+    "client_country": "Paris",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Paris",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-ml-hydrologist-flood-forecasting-zurich-328059",
+    "title": "ML Hydrologist, Flood Forecasting",
+    "description": "About the RoleGlobal ML flood models now outperform traditional approaches on large rivers, but they still break down in the small, fast catchments where flash floods happen. Riverkin, a VC-backed ETH Zürich Spin-off, is closing that gap. We start from hydrological models trained across thousands of catchments worldwid",
+    "link": "https://www.arbeitnow.ch/jobs/companies/riverkin/ml-hydrologist-flood-forecasting-zurich-328059",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "python",
+      "pytorch",
+      "fine-tuning"
+    ],
+    "posted_at": "3h ago",
+    "posted_ts": 1796029252000,
+    "budget": "Not specified",
+    "client_country": "Zürich",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Zürich",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-systems-it-engineer-100-zug-496853",
+    "title": "Systems & IT Engineer (w/m/d) 100%",
+    "description": "Please note that for this position, we'll only consider applications from people who are already living in Switzerland. About Papers Papers is a software engineering company founded on high-tech talent. We support the full lifecycle of innovative web3 products — from concept to software market fit — building secure, sc",
+    "link": "https://www.arbeitnow.ch/jobs/companies/papers-ag/systems-it-engineer-100-zug-496853",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "python",
+      "bash",
+      "postgresql",
+      "docker",
+      "linux",
+      "aws",
+      "ci/cd"
+    ],
+    "posted_at": "3h ago",
+    "posted_ts": 1796029251000,
+    "budget": "Not specified",
+    "client_country": "Zug",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Zug",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-hr-data-migration-specialist-oracle-hcm-sap-adp-freelance-berlin-101177",
+    "title": "HR Data Migration Specialist – Oracle HCM / SAP / ADP (Freelance)",
+    "description": "We are looking for an experienced, hands-on HR Data Migration Specialist to support an international HR and payroll transformation project.The project involves migrating HR and payroll data from SAP HCM and SAP SuccessFactors Employee Central into Oracle Fusion Cloud HCM and ADP GlobalView.The target data structures an",
+    "link": "https://www.arbeitnow.com/jobs/companies/sidekick-network-gmbh-co-kg/hr-data-migration-specialist-oracle-hcm-sap-adp-freelance-berlin-101177",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "python",
+      "sql",
+      "data structures"
+    ],
+    "posted_at": "3h ago",
+    "posted_ts": 1796029248000,
+    "budget": "Not specified",
+    "client_country": "Berlin",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-enterprise-account-executive-benelux-amsterdam-308168",
+    "title": "Enterprise Account Executive, Benelux",
+    "description": "Help the world move AI.At Kong, we're building the connectivity layer that brings AI, APIs, and applications together. Our work helps organizations innovate faster, more securely, and more efficiently.We're looking for people who think boldly, lead with purpose, and want to make an impact. If you're ready to take on me",
+    "link": "https://www.arbeitnow.nl/jobs/companies/kong/enterprise-account-executive-benelux-amsterdam-308168",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "c"
+    ],
+    "posted_at": "5h ago",
+    "posted_ts": 1796020814000,
+    "budget": "Not specified",
+    "client_country": "Netherlands",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Netherlands",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-founding-account-executive-dach-germany-171298",
+    "title": "Founding Account Executive (DACH)",
+    "description": "About UsCondukt is the next-generation compliance platform for financial services, offering an agentic solution powered by real-time data for business identity.Always-on and policy-aware, Condukt enables financial institutions and fintechs to gain actionable insights into business verification - unlocking growth, incre",
+    "link": "https://www.arbeitnow.com/jobs/companies/condukt/founding-account-executive-dach-germany-171298",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "c"
+    ],
+    "posted_at": "8h ago",
+    "posted_ts": 1796010241000,
+    "budget": "Not specified",
+    "client_country": "Germany",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Germany",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-founding-account-executive-france-paris-361257",
+    "title": "Founding Account Executive (France)",
+    "description": "About UsCondukt is the next-generation compliance platform for financial services, offering an agentic solution powered by real-time data for business identity.Always-on and policy-aware, Condukt enables financial institutions and fintechs to gain actionable insights into business verification - unlocking growth, incre",
+    "link": "https://www.arbeitnow.fr/jobs/companies/condukt/founding-account-executive-france-paris-361257",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "c"
+    ],
+    "posted_at": "8h ago",
+    "posted_ts": 1796010236000,
+    "budget": "Not specified",
+    "client_country": "Paris",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Paris",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
     "id": "arbeitnow-bioprocess-data-engineer-hamburg-366232",
     "title": "Bioprocess Data Engineer",
     "description": "At MicroHarvest, we’re reinventing how the world produces protein — fast, sustainably, and at scale. By harnessing the power of microorganisms, we create nutritious proteins that can be made anywhere, helping solve one of humanity’s biggest challenges: feeding a growing world sustainably.We’re now looking for a Bioproc",
@@ -13168,6 +13359,26 @@
     "is_freelance": true,
     "region_locked": true,
     "region_note": "France",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "wwr-proarch-business-system-analyst",
+    "title": "ProArch: Business System Analyst",
+    "description": "&lt;p&gt; &lt;strong&gt;Headquarters:&lt;/strong&gt; India &lt;br /&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href=\"https://jobs.workable.com/company/u8TybTAE2YbYgRVFYov9t4/jobs-at-proarch\"&gt;https://jobs.workable.com/company/u8TybTAE2YbYgRVFYov9t4/jobs-at-proarch&lt;/a&gt; &lt;/p&gt; &lt;p&gt;ESSENTIAL JOB FUNCTIONS",
+    "link": "https://weworkremotely.com/remote-jobs/proarch-business-system-analyst",
+    "source": "WeWorkRemotely",
+    "matched_skills": [
+      "sql"
+    ],
+    "posted_at": "18d ago",
+    "posted_ts": 1794416459000,
+    "budget": "Not specified",
+    "client_country": "Remote",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
     "link_validated": true,
     "link_status": "DIRECT"
   },
