@@ -1,5 +1,206 @@
 [
   {
+    "id": "arbeitnow-data-scientist-fund-business-zurich-184239",
+    "title": "Data Scientist Fund Business",
+    "description": "coni + partner, established 1993, is a consultancy company with headquarters in Zurich and subsidiaries in Düsseldorf and Shanghai. We are specialised in custom-fit staffing in tune with the corporate culture by ensuring a perfect match of professional skills, references and personal as well as social skills of success",
+    "link": "https://www.arbeitnow.ch/jobs/companies/conipartner-ag/data-scientist-fund-business-zurich-184239",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "python",
+      "sql"
+    ],
+    "posted_at": "2h ago",
+    "posted_ts": 1796454052000,
+    "budget": "Not specified",
+    "client_country": "Zürich",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Zürich",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-remote-product-engineer-agentic-ai-squad-295447",
+    "title": "Product Engineer - Agentic AI Squad",
+    "description": "Let's fix hospitality, for good.Hospitality is tough - margins are thin, waste is high, and teams are stretched. But it doesn't have to be this hard. That's why we built Nory.Our CEO, Conor, knows the pain first-hand. After founding and scaling Mad Egg in Ireland, he got fed up with juggling \"market-leading\" systems, c",
+    "link": "https://www.arbeitnow.co.uk/jobs/companies/nory/remote-product-engineer-agentic-ai-squad-295447",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "python",
+      "typescript",
+      "react",
+      "fastapi",
+      "node.js",
+      "mongodb",
+      "docker",
+      "aws",
+      "llm"
+    ],
+    "posted_at": "2h ago",
+    "posted_ts": 1796452813000,
+    "budget": "Not specified",
+    "client_country": "UK - Remote",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-remote-applied-data-scientist-agentic-ai-squad-60140",
+    "title": "Applied Data Scientist - Agentic AI Squad",
+    "description": "Let's fix hospitality, for good.Hospitality is tough - margins are thin, waste is high, and teams are stretched. But it doesn't have to be this hard. That's why we built Nory.Our CEO, Conor, knows the pain first-hand. After founding and scaling Mad Egg in Ireland, he got fed up with juggling \"market-leading\" systems, c",
+    "link": "https://www.arbeitnow.co.uk/jobs/companies/nory/remote-applied-data-scientist-agentic-ai-squad-60140",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "python",
+      "typescript",
+      "aws",
+      "llm",
+      "fine-tuning"
+    ],
+    "posted_at": "2h ago",
+    "posted_ts": 1796452813000,
+    "budget": "Not specified",
+    "client_country": "UK - Remote",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-field-applications-engineer-inline-metrology-munich-118228",
+    "title": "Field Applications Engineer (Inline Metrology) (f/m/d)",
+    "description": "DescriptionQuantumDiamonds is a novel equipment vendor from Germany which builds magnetic field imaging systems based on quantum sensors. Our systems are installed in Europe, the United States and Asia, where they map electrical current inside HBM stacks and advanced packaging structures when established failure analys",
+    "link": "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/field-applications-engineer-inline-metrology-munich-118228",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "c"
+    ],
+    "posted_at": "2h ago",
+    "posted_ts": 1796452811000,
+    "budget": "Not specified",
+    "client_country": "Munich HQ",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-cloud-and-platform-engineer-zurich-468842",
+    "title": "Cloud and Platform Engineer",
+    "description": "For a renowned Swiss bank in Zurich, we are looking for an experienced cloud and platform engineer. You will provision and run platform services as code, depending on the team, with a focus on Entra ID automation, a data platform on Azure or a Kafka platform on Kubernetes.Your tasksProvision platform services with infr",
+    "link": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/cloud-and-platform-engineer-zurich-468842",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "python",
+      "docker",
+      "git",
+      "ci/cd"
+    ],
+    "posted_at": "2h ago",
+    "posted_ts": 1796452300000,
+    "budget": "Not specified",
+    "client_country": "Zurich, Zürich, Switzerland",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Zurich, Zürich, Switzerland",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-working-student-intern-gtm-ai-growth-development-hamburg-411526",
+    "title": "Working Student / Intern GTM AI Growth Development (f/m/d)",
+    "description": "OUR PURPOSE AT PLANCRAFTBuilding the backbone of European trades – together, with modern software and smart AI solutions.We don’t just develop software – we’re on a mission to give tradespeople and contractors more room to focus on what matters. We do this by providing a practical SaaS solution that works the way they ",
+    "link": "https://www.arbeitnow.com/jobs/companies/plancraft/working-student-intern-gtm-ai-growth-development-hamburg-411526",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "javascript",
+      "n8n",
+      "figma"
+    ],
+    "posted_at": "5h ago",
+    "posted_ts": 1796442196000,
+    "budget": "Not specified",
+    "client_country": "Hamburg (hybrid)",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Hamburg (hybrid)",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-talent-partner-paris-118990",
+    "title": "Talent Partner",
+    "description": "Who we areComand AI is building a global technology leader focused on defense &amp; security. The company was co-founded in 2023 by Loïc Mougeolle, Marie Inuzuka and Quentin Le Pape, drawing from their unique experience at defense industry leaders and world-class tech companies.The world of defense &amp; security are b",
+    "link": "https://www.arbeitnow.fr/jobs/companies/comand-ai/talent-partner-paris-118990",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "c"
+    ],
+    "posted_at": "5h ago",
+    "posted_ts": 1796442188000,
+    "budget": "Not specified",
+    "client_country": "Paris",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-product-designer-paris-37675",
+    "title": "Product Designer",
+    "description": "Vestiaire Collective is the leading global platform for desirable pre-loved fashion and a pioneer in transforming how people consume fashion. &nbsp; Our mission is simple: make circular fashion the norm, not the exception.Through technology, expertise, and a highly engaged global community, we enable millions of people",
+    "link": "https://www.arbeitnow.fr/jobs/companies/vestiairecollective/product-designer-paris-37675",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "figma",
+      "prototyping",
+      "embedded"
+    ],
+    "posted_at": "6h ago",
+    "posted_ts": 1796440044000,
+    "budget": "Not specified",
+    "client_country": "Paris",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-customer-support-working-student-the-hague-306207",
+    "title": "Customer Support Working Student",
+    "description": "Customer Support Working StudentLooking for a part-time role where you can build practical experience in customer support and cybersecurity? Join Eye Security and help customers get clear, timely answers while learning from colleagues who work with real-world security challenges every day!What you’ll doHelp customers a",
+    "link": "https://www.arbeitnow.nl/jobs/companies/eye-security/customer-support-working-student-the-hague-306207",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "c",
+      "embedded"
+    ],
+    "posted_at": "8h ago",
+    "posted_ts": 1796431218000,
+    "budget": "Not specified",
+    "client_country": "The Hague - hybrid",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "The Hague - hybrid",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
     "id": "arbeitnow-working-student-content-berlin-42940",
     "title": "Working Student, Content",
     "description": "About WeflowWe’re on a mission to be a frontier Revenue AI tool that B2B revenue teams can use to run their revenue org. We capture Salesforce data automatically to give revenue teams complete visibility into their deals, pipeline, and forecast. More than 300 companies use Weflow, including Retool, BenchSci and IDnow. ",
@@ -537,6 +738,30 @@
     "is_freelance": true,
     "region_locked": true,
     "region_note": "Zürich",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "rok-1138556",
+    "title": "Software Engineer, Developer Relations",
+    "description": "Who We AreVultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active customers across 185 countries for its flexibl",
+    "link": "https://remoteOK.com/remote-jobs/remote-software-engineer-developer-relations-vultr-1138556",
+    "source": "RemoteOK",
+    "matched_skills": [
+      "javascript",
+      "next.js",
+      "fastapi",
+      "flask",
+      "docker"
+    ],
+    "posted_at": "1d ago",
+    "posted_ts": 1796371206000,
+    "budget": "Not specified",
+    "client_country": "Asia",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
     "link_validated": true,
     "link_status": "DIRECT"
   },
@@ -14636,6 +14861,29 @@
     "link_status": "DIRECT"
   },
   {
+    "id": "wwr-v4c-ai-databricks-qa-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+    "title": "V4C.ai: Databricks QA Engineer",
+    "description": "&lt;p&gt; &lt;strong&gt;Headquarters:&lt;/strong&gt; United States &lt;br /&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href=\"https://jobs.workable.com/company/kb5Wja5n4RGDc2pq5FujAz/jobs-at-v4c.ai\"&gt;https://jobs.workable.com/company/kb5Wja5n4RGDc2pq5FujAz/jobs-at-v4c.ai&lt;/a&gt; &lt;/p&gt; &lt;p&gt;&lt;/p&gt;About V",
+    "link": "https://weworkremotely.com/remote-jobs/v4c-ai-databricks-qa-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+    "source": "WeWorkRemotely",
+    "matched_skills": [
+      "python",
+      "sql",
+      "c",
+      "llm"
+    ],
+    "posted_at": "21d ago",
+    "posted_ts": 1794585493000,
+    "budget": "Not specified",
+    "client_country": "Remote",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
     "id": "arbeitnow-operations-efficiency-intern-bordeaux-276688",
     "title": "Operations Efficiency Intern",
     "description": "Hi, we’re Back Market.We’re here to help make tech reliable, affordable, and better than new. We're a global marketplace for refurbished devices, helping lower our collective environmental impact by providing trustworthy, affordable tech with 92% less carbon emissions than new.Yep, you read that right. Turns out refurb",
@@ -16309,6 +16557,29 @@
     "link_status": "DIRECT"
   },
   {
+    "id": "wwr-sezzle-data-engineer-ii-credit-reporting?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+    "title": "Sezzle: Data Engineer II, Credit Reporting",
+    "description": "&lt;p&gt; &lt;strong&gt;Headquarters:&lt;/strong&gt; Turkey &lt;br /&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href=\"https://sezzle.com\"&gt;https://sezzle.com&lt;/a&gt; &lt;/p&gt; &lt;p&gt;&lt;strong&gt;&lt;strong&gt;The salary range for this role is&amp;nbsp;&lt;/strong&gt;$2,800 - $4,500&lt;strong&gt;&amp;nbsp;per m",
+    "link": "https://weworkremotely.com/remote-jobs/sezzle-data-engineer-ii-credit-reporting?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+    "source": "WeWorkRemotely",
+    "matched_skills": [
+      "python",
+      "sql",
+      "postgresql",
+      "aws"
+    ],
+    "posted_at": "23d ago",
+    "posted_ts": 1794416473000,
+    "budget": "Not specified",
+    "client_country": "Remote",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
     "id": "wwr-proarch-business-system-analyst",
     "title": "ProArch: Business System Analyst",
     "description": "&lt;p&gt; &lt;strong&gt;Headquarters:&lt;/strong&gt; India &lt;br /&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href=\"https://jobs.workable.com/company/u8TybTAE2YbYgRVFYov9t4/jobs-at-proarch\"&gt;https://jobs.workable.com/company/u8TybTAE2YbYgRVFYov9t4/jobs-at-proarch&lt;/a&gt; &lt;/p&gt; &lt;p&gt;ESSENTIAL JOB FUNCTIONS",
@@ -16318,6 +16589,26 @@
       "sql"
     ],
     "posted_at": "18d ago",
+    "posted_ts": 1794416459000,
+    "budget": "Not specified",
+    "client_country": "Remote",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "wwr-proarch-business-system-analyst?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+    "title": "ProArch: Business System Analyst",
+    "description": "&lt;p&gt; &lt;strong&gt;Headquarters:&lt;/strong&gt; India &lt;br /&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href=\"https://jobs.workable.com/company/u8TybTAE2YbYgRVFYov9t4/jobs-at-proarch\"&gt;https://jobs.workable.com/company/u8TybTAE2YbYgRVFYov9t4/jobs-at-proarch&lt;/a&gt; &lt;/p&gt; &lt;p&gt;ESSENTIAL JOB FUNCTIONS",
+    "link": "https://weworkremotely.com/remote-jobs/proarch-business-system-analyst?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+    "source": "WeWorkRemotely",
+    "matched_skills": [
+      "sql"
+    ],
+    "posted_at": "23d ago",
     "posted_ts": 1794416459000,
     "budget": "Not specified",
     "client_country": "Remote",
@@ -18428,6 +18719,27 @@
     "link_status": "DIRECT"
   },
   {
+    "id": "wwr-exa-support-engineer-paygo?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+    "title": "Exa: Support Engineer, PAYGO",
+    "description": "&lt;p&gt; &lt;strong&gt;Headquarters:&lt;/strong&gt; &lt;br /&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href=\"https://exa.ai/\"&gt;https://exa.ai/&lt;/a&gt; &lt;/p&gt; &lt;h2&gt;About Exa&lt;/h2&gt;&lt;p&gt;&lt;em&gt;We raised a $250M Series C to build the search engine for AIs. Led by a16z, with existing investors Ben",
+    "link": "https://weworkremotely.com/remote-jobs/exa-support-engineer-paygo?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+    "source": "WeWorkRemotely",
+    "matched_skills": [
+      "c",
+      "rag"
+    ],
+    "posted_at": "26d ago",
+    "posted_ts": 1794157243000,
+    "budget": "Not specified",
+    "client_country": "Remote",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
     "id": "arbeitnow-data-scientist-all-genders-berlin-berlin-309756",
     "title": "Data Scientist (all genders)",
     "description": "&lt;p&gt;At flaconi, we believe that&amp;nbsp;&lt;span class=&quot;lila-hg&quot;&gt;&lt;strong&gt;diversity&lt;/strong&gt;&lt;/span&gt;&amp;nbsp;fuels creativity, innovation and growth. It thrives in all its forms of beauty. Our team is a mosaic of individuals from different backgrounds, cultures and life journeys, all",
@@ -19124,6 +19436,32 @@
       "notion"
     ],
     "posted_at": "20d ago",
+    "posted_ts": 1794070872000,
+    "budget": "Not specified",
+    "client_country": "Remote",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "wwr-oneimaging-cloud-systems-administrator?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+    "title": "OneImaging: Cloud Systems Administrator",
+    "description": "&lt;p&gt; &lt;strong&gt;Headquarters:&lt;/strong&gt; &lt;br /&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href=\"https://oneimaging.com\"&gt;https://oneimaging.com&lt;/a&gt; &lt;/p&gt; &lt;div&gt;&lt;p&gt;Radiology is the second most used healthcare service, used by over 51% of the workforce annually. Despite the critical",
+    "link": "https://weworkremotely.com/remote-jobs/oneimaging-cloud-systems-administrator?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+    "source": "WeWorkRemotely",
+    "matched_skills": [
+      "python",
+      "bash",
+      "rest apis",
+      "mongodb",
+      "aws",
+      "figma",
+      "notion"
+    ],
+    "posted_at": "27d ago",
     "posted_ts": 1794070872000,
     "budget": "Not specified",
     "client_country": "Remote",
@@ -20146,6 +20484,27 @@
     "link_status": "DIRECT"
   },
   {
+    "id": "wwr-karat-software-engineer-interviewer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+    "title": "Karat: Software Engineer Interviewer",
+    "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0171/6715/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt; &lt;p&gt; &lt;strong&gt;Headquarters:&lt;/strong&gt; Seattle &lt;br /&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href=\"https://karat.com/\"&gt;https://karat.com/&lt",
+    "link": "https://weworkremotely.com/remote-jobs/karat-software-engineer-interviewer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+    "source": "WeWorkRemotely",
+    "matched_skills": [
+      "data structures",
+      "algorithms"
+    ],
+    "posted_at": "28d ago",
+    "posted_ts": 1793989672000,
+    "budget": "Not specified",
+    "client_country": "Remote",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
     "id": "arbeitnow-designer-freelance-berlin-98277",
     "title": "Designer (Freelance, m/f/d)",
     "description": "Your mission About L1VE L1VE is a growing media and technology company with offices in Berlin and New York. With immersive 14K/3D/360° streaming technology and innovative live formats, we are changing the way people experience sports, music and entertainment. Your Role As Designer, you shape how L1VE looks and how peop",
@@ -20632,6 +20991,29 @@
     "link_status": "DIRECT"
   },
   {
+    "id": "wwr-golden-1-credit-union-web-applications-programmer-ii-sitecore-development-required?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+    "title": "Golden 1 Credit Union: Web Applications Programmer II (Sitecore Development Required)",
+    "description": "&lt;p&gt; &lt;strong&gt;Headquarters:&lt;/strong&gt; 8945 Cal Center Dr, Sacramento, CA 95826, USA &lt;br /&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href=\"http://golden1.com\"&gt;http://golden1.com&lt;/a&gt; &lt;/p&gt; &lt;div&gt;JOB TITLE: Web Applications Programmer II Department: IT – Digital Platform Delivery&amp;",
+    "link": "https://weworkremotely.com/remote-jobs/golden-1-credit-union-web-applications-programmer-ii-sitecore-development-required?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+    "source": "WeWorkRemotely",
+    "matched_skills": [
+      "javascript",
+      "sql",
+      "c",
+      "sql server"
+    ],
+    "posted_at": "29d ago",
+    "posted_ts": 1793913878000,
+    "budget": "Not specified",
+    "client_country": "Remote",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
     "id": "arbeitnow-data-engineer-snowflake-finance-data-platform-zurich-385154",
     "title": "Data Engineer (Snowflake / Finance Data Platform)",
     "description": "For our client in the financial services industry, we are looking for an experienced Data Engineer specializing in Snowflake, SQL, and Python. In this role, you will support the further development of a modern Finance Data Platform. The primary focus is on integrating financial data into Snowflake, enhancing existing F",
@@ -20760,6 +21142,31 @@
       "ai agents"
     ],
     "posted_at": "18d ago",
+    "posted_ts": 1793898547000,
+    "budget": "Not specified",
+    "client_country": "Remote",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "wwr-toptal-cryptography-specialist-for-ai-lab?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+    "title": "Toptal: Cryptography Specialist for AI lab",
+    "description": "&lt;p&gt; &lt;strong&gt;Headquarters:&lt;/strong&gt; &lt;/p&gt; &lt;p&gt;Overview&lt;/p&gt;&lt;p&gt;A fast-growing AI evaluation company is building expert-level benchmarks that test how well AI agents handle real professional work in the terminal. We are hiring cryptography experts to turn real, paid tasks from their ",
+    "link": "https://weworkremotely.com/remote-jobs/toptal-cryptography-specialist-for-ai-lab?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+    "source": "WeWorkRemotely",
+    "matched_skills": [
+      "python",
+      "c",
+      "docker",
+      "linux",
+      "git",
+      "ai agents"
+    ],
+    "posted_at": "29d ago",
     "posted_ts": 1793898547000,
     "budget": "Not specified",
     "client_country": "Remote",
