@@ -1,5 +1,152 @@
 [
   {
+    "id": "arbeitnow-strategic-account-executive-united-kingdom-179846",
+    "title": "Strategic Account Executive",
+    "description": "About Smartcat Smartcat is building the future of work, where human expertise meets digital teammates to drive 10x to 1000x productivity gains for the world's leading enterprises. We're on the frontier of an entirely new category: Agentic AI. We enable enterprises to build high-performing hybrid workforces made up of b",
+    "link": "https://www.arbeitnow.co.uk/jobs/companies/smartcat/strategic-account-executive-united-kingdom-179846",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "c",
+      "ai agents"
+    ],
+    "posted_at": "2h ago",
+    "posted_ts": 1796485530000,
+    "budget": "Not specified",
+    "client_country": "United Kingdom",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "United Kingdom",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-remote-us-tax-and-accounting-specialist-cpa-ea-part-time-129787",
+    "title": "US Tax and Accounting Specialist (CPA / EA), Part-time",
+    "description": "About usRuby Labs is a leading tech company that creates and operates innovative consumer products. We offer a diverse range of opportunities across the health, education, and entertainment industries. Our innovative teams are driving the future of consumer-led products, and we're always looking for passionate individu",
+    "link": "https://www.arbeitnow.com/jobs/companies/ruby-labs/remote-us-tax-and-accounting-specialist-cpa-ea-part-time-129787",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "python",
+      "sql",
+      "c",
+      "git",
+      "ai agents"
+    ],
+    "posted_at": "2h ago",
+    "posted_ts": 1796485219000,
+    "budget": "Not specified",
+    "client_country": "Remote",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-293150",
+    "title": "Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d)",
+    "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktuell suchen wir für einen unserer Kunden eine:n Cloud DevSecO",
+    "link": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-293150",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "python",
+      "linux",
+      "ci/cd"
+    ],
+    "posted_at": "2h ago",
+    "posted_ts": 1796484678000,
+    "budget": "Not specified",
+    "client_country": "Homeoffice",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Homeoffice",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-founding-account-executive-dach-germany-473239",
+    "title": "Founding Account Executive (DACH)",
+    "description": "About UsCondukt is the next-generation compliance platform for financial services, offering an agentic solution powered by real-time data for business identity.Always-on and policy-aware, Condukt enables financial institutions and fintechs to gain actionable insights into business verification - unlocking growth, incre",
+    "link": "https://www.arbeitnow.com/jobs/companies/condukt/founding-account-executive-dach-germany-473239",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "c"
+    ],
+    "posted_at": "5h ago",
+    "posted_ts": 1796474413000,
+    "budget": "Not specified",
+    "client_country": "Germany",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Germany",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-founding-account-executive-france-paris-325426",
+    "title": "Founding Account Executive (France)",
+    "description": "About UsCondukt is the next-generation compliance platform for financial services, offering an agentic solution powered by real-time data for business identity.Always-on and policy-aware, Condukt enables financial institutions and fintechs to gain actionable insights into business verification - unlocking growth, incre",
+    "link": "https://www.arbeitnow.fr/jobs/companies/condukt/founding-account-executive-france-paris-325426",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "c"
+    ],
+    "posted_at": "5h ago",
+    "posted_ts": 1796474413000,
+    "budget": "Not specified",
+    "client_country": "Paris",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Paris",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "jobicy-167554",
+    "title": "AI/ML Engineer - freelancer",
+    "description": "Tasks: Build and continuously evolve shared AI capabilities, reusable services, and engineering accelerators that can be adopted across multiple construction software products. Design and implement production-grade AI systems including LLM-based experiences, retrieval pipelines, tool use, orchestration layers, and agen",
+    "link": "https://jobicy.com/jobs/167554-ai-ml-engineer-freelancer",
+    "source": "Jobicy",
+    "matched_skills": [
+      "llm"
+    ],
+    "posted_at": "6h ago",
+    "posted_ts": 1796471038000,
+    "budget": "Not specified",
+    "client_country": "Poland",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Poland",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-travel-customer-service-coordinator-73983",
+    "title": "Travel & Customer Service Coordinator",
+    "description": "&lt;p&gt;We know why you are reading about this opportunity. You are driven to achieve goals. You are looking to make a direct impact. You want to work in a culture where your co-workers work as part of a diverse team, communicate across departments, and have a positive attitude. If we had to guess, you are innovative ",
+    "link": "https://www.arbeitnow.fr/jobs/companies/suvoda/travel-customer-service-coordinator-73983",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "c"
+    ],
+    "posted_at": "8h ago",
+    "posted_ts": 1796464519000,
+    "budget": "Not specified",
+    "client_country": "On-site",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "On-site",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
     "id": "arbeitnow-data-scientist-fund-business-zurich-184239",
     "title": "Data Scientist Fund Business",
     "description": "coni + partner, established 1993, is a consultancy company with headquarters in Zurich and subsidiaries in Düsseldorf and Shanghai. We are specialised in custom-fit staffing in tune with the corporate culture by ensuring a perfect match of professional skills, references and personal as well as social skills of success",
@@ -542,6 +689,26 @@
     "link_status": "DIRECT"
   },
   {
+    "id": "rok-1138580",
+    "title": "Membership Content Producer",
+    "description": "About Healthy GamerIf you grew up on the Internet like us, you know mental health is more important than ever. But many people face obstacles when seeking traditional mental health care, like finding the right support or having the right insurance.At Healthy Gamer, we think modern mental health care should be inclusive",
+    "link": "https://remoteOK.com/remote-jobs/remote-membership-content-producer-healthy-gamer-1138580",
+    "source": "RemoteOK",
+    "matched_skills": [
+      "notion"
+    ],
+    "posted_at": "1d ago",
+    "posted_ts": 1796398808000,
+    "budget": "Not specified",
+    "client_country": "US Only",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "US Only",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
     "id": "arbeitnow-validation-robotics-engineer-zurich-336554",
     "title": "Validation Robotics Engineer",
     "description": "You want to help build Europe’s resilience? You want to protect people and critical infrastructure?You want to work at the frontier of high-performance autonomous systems? Join CDDS and take ownership of our robotic End-of-Line test station, ensuring reliable and thorough validation of every drone.CDDS specializes in d",
@@ -588,6 +755,27 @@
     "is_freelance": true,
     "region_locked": true,
     "region_note": "Berlin",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "rok-1138577",
+    "title": "LATAM- Virtual Events Coordinator  (Argentina Listed for Platform Purposes)",
+    "description": "Virtual Events Coordinator - Remote (LATAM)Location: Remote (Latin America)Type: Full-Time Contractor (2-year renewable contract; starts with a 3-month trial period)Pay: $800 USD/month during the 3-month trial period, increasing to $1,000 USD/month base upon successful reviewTop Requirements: English proficiency, 1+ ye",
+    "link": "https://remoteOK.com/remote-jobs/remote-latam-virtual-events-coordinator-argentina-listed-for-platform-purposes-ruvixx-1138577",
+    "source": "RemoteOK",
+    "matched_skills": [
+      "zapier",
+      "microsoft teams"
+    ],
+    "posted_at": "1d ago",
+    "posted_ts": 1796395204000,
+    "budget": "Not specified",
+    "client_country": "Latin America",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Latin America",
     "link_validated": true,
     "link_status": "DIRECT"
   },
@@ -718,6 +906,27 @@
     "is_freelance": true,
     "region_locked": true,
     "region_note": "Berre-l'Étang",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "rok-1138561",
+    "title": "Junior Performance Marketer (Remote - Ukraine)",
+    "description": "Our Vision &amp; Productsð EverAI â Building the Future of AI CompanionshipOne of the Top Largest &amp; Fastest-Growing AI Companies in the World60 Million Users in 3 years â Help Us Reach 100M first, 500M nextAt EverAI, weâre shaping what it means to connect with AI. With 60 million users and counting, we're ",
+    "link": "https://remoteOK.com/remote-jobs/remote-junior-performance-marketer-remote-ukraine-everai-1138561",
+    "source": "RemoteOK",
+    "matched_skills": [
+      "llm",
+      "hugging face"
+    ],
+    "posted_at": "1d ago",
+    "posted_ts": 1796376005000,
+    "budget": "$37000 - $47000 / yr",
+    "client_country": "Europe",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Europe",
     "link_validated": true,
     "link_status": "DIRECT"
   },
