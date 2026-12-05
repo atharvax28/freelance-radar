@@ -1,5 +1,128 @@
 [
   {
+    "id": "arbeitnow-data-analyst-logistics-berlin-150656",
+    "title": "Data Analyst - Logistics",
+    "description": "Maybe you call yourself a Data Specialist, a BI Consultant, a \"why-does-this-number-not-match-their-Excel\" specialist… or maybe you just call yourself Sam. Whatever you call yourself: we're bringing a whole group of container terminals onto one data platform, and you will help us do that in the best way by getting to k",
+    "link": "https://www.arbeitnow.com/jobs/companies/all-your-bi/data-analyst-logistics-berlin-150656",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "python",
+      "sql"
+    ],
+    "posted_at": "1h ago",
+    "posted_ts": 1796509205000,
+    "budget": "Not specified",
+    "client_country": "Berlin",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Berlin",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-remote-software-engineer-treasury-21336",
+    "title": "Software Engineer, Treasury",
+    "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Lithic is the modern card issuing and processing platform empowering ambitious financial companies to build the future of payments.&lt;/p&gt; &lt;p&gt;Our infrastructure powers card programs for 100+ innovative clients, from fintechs reimagining credit and digital ban",
+    "link": "https://www.arbeitnow.nl/jobs/companies/lithic/remote-software-engineer-treasury-21336",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "python",
+      "aws"
+    ],
+    "posted_at": "2h ago",
+    "posted_ts": 1796507732000,
+    "budget": "Not specified",
+    "client_country": "Remote - USA, Canada (British Columbia or Ontario), or Europe (Czech Republic, or Poland)",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-full-stack-developer-music-audio-berlin-438430",
+    "title": "Full-Stack Developer, Music & Audio",
+    "description": "Who we areMelotech is revolutionizing media and entertainment. We create art through technology for humans to enjoy. In just 24 months, our work has been heard, watched and loved for over 4 billion minutes worldwide.Founded by entrepreneur and investor Soheil Mirpour, Melotech has raised more than $16M from Drive Capit",
+    "link": "https://www.arbeitnow.com/jobs/companies/melotech/full-stack-developer-music-audio-berlin-438430",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "next.js",
+      "node.js"
+    ],
+    "posted_at": "5h ago",
+    "posted_ts": 1796496012000,
+    "budget": "Not specified",
+    "client_country": "Berlin",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-entrepreneur-in-residence-intern-berlin-396304",
+    "title": "Entrepreneur in Residence (Intern)",
+    "description": "Who we areMelotech is revolutionizing media and entertainment. We create art through technology for humans to enjoy. In just 24 months, our work has been heard, watched and loved for over 4 billion minutes worldwide.Founded by entrepreneur and investor Soheil Mirpour, Melotech has raised more than $16M from Drive Capit",
+    "link": "https://www.arbeitnow.com/jobs/companies/melotech/entrepreneur-in-residence-intern-berlin-396304",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "system design"
+    ],
+    "posted_at": "5h ago",
+    "posted_ts": 1796496012000,
+    "budget": "Not specified",
+    "client_country": "Berlin",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-founders-associate-berlin-147778",
+    "title": "Founders Associate",
+    "description": "Who we areMelotech is revolutionizing media and entertainment. We create art through technology for humans to enjoy. In just 24 months, our work has been heard, watched and loved for over 4 billion minutes worldwide.Founded by entrepreneur and investor Soheil Mirpour, Melotech has raised more than $16M from Drive Capit",
+    "link": "https://www.arbeitnow.com/jobs/companies/melotech/founders-associate-berlin-147778",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "c"
+    ],
+    "posted_at": "5h ago",
+    "posted_ts": 1796496012000,
+    "budget": "Not specified",
+    "client_country": "Berlin",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-entrepreneur-in-residence-berlin-453868",
+    "title": "Entrepreneur in Residence",
+    "description": "Who we areMelotech is revolutionizing media and entertainment. We create art through technology for humans to enjoy. In just 24 months, our work has been heard, watched and loved for over 4 billion minutes worldwide.Founded by entrepreneur and investor Soheil Mirpour, Melotech has raised more than $16M from Drive Capit",
+    "link": "https://www.arbeitnow.com/jobs/companies/melotech/entrepreneur-in-residence-berlin-453868",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "system design"
+    ],
+    "posted_at": "5h ago",
+    "posted_ts": 1796496012000,
+    "budget": "Not specified",
+    "client_country": "Berlin",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
     "id": "arbeitnow-strategic-account-executive-united-kingdom-179846",
     "title": "Strategic Account Executive",
     "description": "About Smartcat Smartcat is building the future of work, where human expertise meets digital teammates to drive 10x to 1000x productivity gains for the world's leading enterprises. We're on the frontier of an entirely new category: Agentic AI. We enable enterprises to build high-performing hybrid workforces made up of b",
@@ -12772,6 +12895,28 @@
     "is_freelance": true,
     "region_locked": true,
     "region_note": "Gardanne, Provence-Alpes-Côte d'Azur, France",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "wwr-careerflow-ai-code-reviewer-golang?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+    "title": "Careerflow.ai: Code Reviewer - Golang",
+    "description": "&lt;p&gt; &lt;strong&gt;Headquarters:&lt;/strong&gt; United States &lt;br /&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href=\"https://www.careerflow.ai\"&gt;https://www.careerflow.ai&lt;/a&gt; &lt;/p&gt; &lt;p&gt;&lt;strong&gt;About the Role:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;We are looking for experienced software engine",
+    "link": "https://weworkremotely.com/remote-jobs/careerflow-ai-code-reviewer-golang?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+    "source": "WeWorkRemotely",
+    "matched_skills": [
+      "docker",
+      "git",
+      "llm"
+    ],
+    "posted_at": "18d ago",
+    "posted_ts": 1794938502000,
+    "budget": "Not specified",
+    "client_country": "Remote",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": false,
+    "region_note": "",
     "link_validated": true,
     "link_status": "DIRECT"
   },
