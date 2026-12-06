@@ -1,5 +1,115 @@
 [
   {
+    "id": "arbeitnow-freelance-technical-product-owner-enterprise-ai-aws-cloud-remote-berlin-302799",
+    "title": "Freelance Technical Product Owner – Enterprise AI & AWS Cloud (m/w/d) | Remote",
+    "description": "ProjektumfeldFür ein Kundenprojekt innerhalb suchen wir einen erfahrenen Technical Product Owner zur strategischen und operativen Weiterentwicklung einer zentralen KI-Plattform.Im Mittelpunkt des Vorhabens steht die Bereitstellung einer unternehmensweiten Plattform, die Führungskräften, Fachabteilungen und Mitarbeitend",
+    "link": "https://www.arbeitnow.com/jobs/companies/time-to-hire/freelance-technical-product-owner-enterprise-ai-aws-cloud-remote-berlin-302799",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "aws",
+      "s3",
+      "rag"
+    ],
+    "posted_at": "5h ago",
+    "posted_ts": 1796553056000,
+    "budget": "Not specified",
+    "client_country": "Berlin",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Berlin",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-remote-forward-deployed-engineer-sa-496668",
+    "title": "Forward Deployed Engineer/SA",
+    "description": "At Oscilar, we're building the most advanced AI Risk Decisioning™ Platform. Banks, fintechs, and digitally native organizations rely on us to manage their fraud, credit, and compliance risk with the power of AI. If you're passionate about solving complex problems and making the internet safer for everyone, this is your",
+    "link": "https://www.arbeitnow.co.uk/jobs/companies/oscilar/remote-forward-deployed-engineer-sa-496668",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "sql",
+      "rest apis",
+      "etl",
+      "aws",
+      "llm",
+      "ai agents",
+      "prototyping",
+      "embedded"
+    ],
+    "posted_at": "6h ago",
+    "posted_ts": 1796550014000,
+    "budget": "Not specified",
+    "client_country": "Remote - UK",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "jobicy-167711",
+    "title": "AR & Collections Associate - Mexico (Temporary role)",
+    "description": "All roles at JumpCloud® are Remote unless otherwise specified in the Job Description. About JumpCloud® JumpCloud® is the AI-powered unified IT management platform designed to secure the modern workforce. By consolidating identity, device, and access management, JumpCloud provides intelligent, secure IT that scales from",
+    "link": "https://jobicy.com/jobs/167711-ar-collections-associate-mexico-temporary-role",
+    "source": "Jobicy",
+    "matched_skills": [
+      "ai agents"
+    ],
+    "posted_at": "7h ago",
+    "posted_ts": 1796545996000,
+    "budget": "Not specified",
+    "client_country": "Mexico",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Mexico",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-embedded-software-engineer-rotterdam-398460",
+    "title": "Embedded Software Engineer",
+    "description": "We are growing rapidly and constantly expanding our global contactless payment ecosystem. To support this momentum, we are looking for a proactive Embedded Software Engineer to take ownership of designing, developing, and implementing software for our state-of-the-art payment terminals.In this role, you will be the dri",
+    "link": "https://www.arbeitnow.nl/jobs/companies/payter-bv/embedded-software-engineer-rotterdam-398460",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "c",
+      "embedded"
+    ],
+    "posted_at": "9h ago",
+    "posted_ts": 1796538725000,
+    "budget": "Not specified",
+    "client_country": "Rotterdam, Zuid-Holland, Nederland",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-front-end-developer-rotterdam-466543",
+    "title": "Front-end Developer",
+    "description": "We are growing rapidly and constantly expanding our global contactless payment ecosystem. To support this momentum, we are looking for a passionate Front-end Developer to take ownership of designing, developing, and implementing applications for our cutting-edge Payter products.You will be the crucial link that flawles",
+    "link": "https://www.arbeitnow.nl/jobs/companies/payter-bv/front-end-developer-rotterdam-466543",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "typescript"
+    ],
+    "posted_at": "9h ago",
+    "posted_ts": 1796538725000,
+    "budget": "Not specified",
+    "client_country": "Rotterdam, Zuid-Holland, Nederland",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
     "id": "arbeitnow-product-engineer-hamburg-472453",
     "title": "Product Engineer (m/f/d)",
     "description": "Our Company \"Buying Labs is the leading global partner for sourcing and distributing premium consumer goods!\" We're looking for a Product Engineer (m/f/d) to join our Tech team at Buying Labs ideally based in Hamburg or remotely for the right fit. In this role, you'll combine deep technical skill with strong product th",
@@ -424,6 +534,29 @@
     "link_status": "DIRECT"
   },
   {
+    "id": "rok-1138621",
+    "title": "LATAM - Jr Solutions Developer",
+    "description": "Jr Solutions Developer - Remote (LATAM)Location: Remote (LATAM), with daily overlap with the team's working hours Type: Full-Time Contractor (starts with a 3-month trial period)Pay: $600 USD/month during the 3-month trial period; up to $1,000 USD/month after, based on performanceTop Requirements:Hands-on experience bui",
+    "link": "https://remoteOK.com/remote-jobs/remote-latam-jr-solutions-developer-ruvixx-1138621",
+    "source": "RemoteOK",
+    "matched_skills": [
+      "python",
+      "javascript",
+      "git",
+      "data structures"
+    ],
+    "posted_at": "1d ago",
+    "posted_ts": 1796475604000,
+    "budget": "Not specified",
+    "client_country": "Latin America",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Latin America",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
     "id": "arbeitnow-founding-account-executive-dach-germany-473239",
     "title": "Founding Account Executive (DACH)",
     "description": "About UsCondukt is the next-generation compliance platform for financial services, offering an agentic solution powered by real-time data for business identity.Always-on and policy-aware, Condukt enables financial institutions and fintechs to gain actionable insights into business verification - unlocking growth, incre",
@@ -464,6 +597,29 @@
     "link_status": "DIRECT"
   },
   {
+    "id": "rok-1138618",
+    "title": "Site Reliability Engineer (AWS & GCP)",
+    "description": "Company DescriptionMiratech helps visionaries change the world. We are a global IT services and consulting company that brings together enterprise and start-up innovation. Today, we support digital transformation for some of the world's largest enterprises. By partnering with both large and small players, we stay at th",
+    "link": "https://remoteOK.com/remote-jobs/remote-site-reliability-engineer-aws-gcp-miratech-1138618",
+    "source": "RemoteOK",
+    "matched_skills": [
+      "python",
+      "sql",
+      "aws",
+      "ci/cd"
+    ],
+    "posted_at": "1d ago",
+    "posted_ts": 1796472004000,
+    "budget": "Not specified",
+    "client_country": "Canada Only",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
     "id": "jobicy-167554",
     "title": "AI/ML Engineer - freelancer",
     "description": "Tasks: Build and continuously evolve shared AI capabilities, reusable services, and engineering accelerators that can be adopted across multiple construction software products. Design and implement production-grade AI systems including LLM-based experiences, retrieval pipelines, tool use, orchestration layers, and agen",
@@ -500,6 +656,26 @@
     "is_freelance": true,
     "region_locked": true,
     "region_note": "On-site",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "rok-1138611",
+    "title": "Managed Enterprise Account Executive - US (Remote)",
+    "description": "Company DescriptionSpectrotel and AireSpring have joined forces to create a leading managed network services platform, combining complementary expertise in connectivity, networking, security, and communications to serve businesses around the world.Spectrotel is redefining managed network services by moving beyond react",
+    "link": "https://remoteOK.com/remote-jobs/remote-managed-enterprise-account-executive-us-remote-airespring-1138611",
+    "source": "RemoteOK",
+    "matched_skills": [
+      "microsoft teams"
+    ],
+    "posted_at": "1d ago",
+    "posted_ts": 1796463603000,
+    "budget": "$125000 - $162500 / yr",
+    "client_country": "US Only",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "US Only",
     "link_validated": true,
     "link_status": "DIRECT"
   },
