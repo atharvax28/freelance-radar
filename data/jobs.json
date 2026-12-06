@@ -1,5 +1,88 @@
 [
   {
+    "id": "arbeitnow-devops-engineer-iam-ping-am-ds-idm-rotterdam-28111",
+    "title": "DevOps Engineer IAM (Ping AM/DS/IDM)",
+    "description": "DevOps Engineer IAM (Ping AM/DS/IDM)You'll shape our IAM for the future with Ping Identity platforms. With deep technical expertise and a sense of architecture, you'll shape Swisscom's security promise to our customers. You'll also contribute hands-on to engineering.What impact will you have?The department is organized",
+    "link": "https://www.arbeitnow.nl/jobs/companies/swisscom/devops-engineer-iam-ping-am-ds-idm-rotterdam-28111",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "docker",
+      "linux",
+      "ci/cd"
+    ],
+    "posted_at": "1h ago",
+    "posted_ts": 1796592685000,
+    "budget": "Not specified",
+    "client_country": "Rotterdam, Zuid-Holland, Netherlands",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Rotterdam, Zuid-Holland, Netherlands",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-data-technical-trainer-london-410402",
+    "title": "Data Technical Trainer",
+    "description": "Every team has AI. Few have mastered it. Humans were built to adapt, but AI is now moving faster than most workforces can.Multiverse is the AI adoption layer: the missing link between the AI tools that companies have invested in and the people expected to use them.Our ambition is to put AI capability in every worker’s ",
+    "link": "https://www.arbeitnow.co.uk/jobs/companies/multiverse/data-technical-trainer-london-410402",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "python",
+      "sql"
+    ],
+    "posted_at": "4h ago",
+    "posted_ts": 1796582422000,
+    "budget": "Not specified",
+    "client_country": "London",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "London",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-responsable-des-vues-et-creations-video-ia-et-ugc-bordeaux-353812",
+    "title": "Responsable des vues · ET Créations (vidéo, IA et UGC)",
+    "description": "Tu sais faire des vues ? Chez nous, chaque vue qualifiée te rapporte.ET Créations, c'est ma marque de mode : des pièces ajustables qu'on porte de mille façons. Notre produit phare, Ton Indispensable, est un haut qui se porte de dizaines de manières différentes : parfait pour la vidéo.Ton job : faire un maximum de vues ",
+    "link": "https://www.arbeitnow.fr/jobs/companies/eva-travel/responsable-des-vues-et-creations-video-ia-et-ugc-bordeaux-353812",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "c"
+    ],
+    "posted_at": "7h ago",
+    "posted_ts": 1796569262000,
+    "budget": "Not specified",
+    "client_country": "Bordeaux",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Bordeaux",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-directrice-ou-directeur-general-et-creations-mode-international-bordeaux-251704",
+    "title": "Directrice ou directeur général · ET Créations (mode, international)",
+    "description": "Plus d'un million d'euros de ventes, en partant de zéro. Maintenant, on fait exploser ET Créations à l'international, avec une toute petite équipe et l'IA.Je cherche la personne qui va diriger la marque avec moi. Tu as les compétences et tu as envie d'un grand projet ? Lis la suite.L'objectif : 1 million d'euros de ven",
+    "link": "https://www.arbeitnow.fr/jobs/companies/eva-travel/directrice-ou-directeur-general-et-creations-mode-international-bordeaux-251704",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "c"
+    ],
+    "posted_at": "7h ago",
+    "posted_ts": 1796569262000,
+    "budget": "Not specified",
+    "client_country": "Bordeaux",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
     "id": "arbeitnow-freelance-technical-product-owner-enterprise-ai-aws-cloud-remote-berlin-302799",
     "title": "Freelance Technical Product Owner – Enterprise AI & AWS Cloud (m/w/d) | Remote",
     "description": "ProjektumfeldFür ein Kundenprojekt innerhalb suchen wir einen erfahrenen Technical Product Owner zur strategischen und operativen Weiterentwicklung einer zentralen KI-Plattform.Im Mittelpunkt des Vorhabens steht die Bereitstellung einer unternehmensweiten Plattform, die Führungskräften, Fachabteilungen und Mitarbeitend",
@@ -13142,6 +13225,31 @@
     "link_status": "DIRECT"
   },
   {
+    "id": "wwr-elvoro-ai-creative-engineer-social-media?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-back-end-programming-jobs",
+    "title": "Elvoro: AI Creative Engineer (Social Media)",
+    "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0171/6817/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt; &lt;p&gt; &lt;strong&gt;Headquarters:&lt;/strong&gt; Elvoro &lt;br /&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href=\"https://elvoro.com/\"&gt;https://elvoro.com/&l",
+    "link": "https://weworkremotely.com/remote-jobs/elvoro-ai-creative-engineer-social-media?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-back-end-programming-jobs",
+    "source": "WeWorkRemotely",
+    "matched_skills": [
+      "python",
+      "javascript",
+      "sql",
+      "react",
+      "git",
+      "prompt engineering"
+    ],
+    "posted_at": "18d ago",
+    "posted_ts": 1794960751000,
+    "budget": "Not specified",
+    "client_country": "Remote",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
     "id": "arbeitnow-account-executive-technology-burson-london-422234",
     "title": "Account Executive, Technology - Burson",
     "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;h3&gt;&lt;strong&gt;Who we are:&lt;/strong&gt;&lt;/h3&gt; &lt;p&gt;Burson, part of WPP, is the global communications leader built to create value for clients through reputation. With highly specialized teams, industry-leading technologies and breakthrough creative, we help",
@@ -13393,6 +13501,30 @@
     "is_freelance": true,
     "region_locked": true,
     "region_note": "Gardanne, Provence-Alpes-Côte d'Azur, France",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "wwr-careerflow-ai-code-reviewer-c-c-latam?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+    "title": "Careerflow.ai: Code Reviewer - C++/C# (LATAM)",
+    "description": "&lt;p&gt; &lt;strong&gt;Headquarters:&lt;/strong&gt; United States &lt;br /&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href=\"https://www.careerflow.ai\"&gt;https://www.careerflow.ai&lt;/a&gt; &lt;/p&gt; &lt;p&gt;&lt;strong&gt;About the Role:&lt;/strong&gt; &lt;br&gt;We are looking for experienced software engineers (tec",
+    "link": "https://weworkremotely.com/remote-jobs/careerflow-ai-code-reviewer-c-c-latam?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+    "source": "WeWorkRemotely",
+    "matched_skills": [
+      "c",
+      "c++",
+      "docker",
+      "git",
+      "llm"
+    ],
+    "posted_at": "19d ago",
+    "posted_ts": 1794938504000,
+    "budget": "Not specified",
+    "client_country": "Remote",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": false,
+    "region_note": "",
     "link_validated": true,
     "link_status": "DIRECT"
   },
