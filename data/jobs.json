@@ -1,5 +1,258 @@
 [
   {
+    "id": "arbeitnow-ausbildung-zum-fachinformatiker-fur-systemintegration-hof-240539",
+    "title": "Ausbildung zum Fachinformatiker für Systemintegration (m/w/d)",
+    "description": "LIFA Logistik GmbH · Hof · Ausbildungsbeginn 1. September 2027Du schraubst gern an Rechnern, richtest für die halbe Familie das WLAN ein und willst wissen, wie ein Firmennetzwerk wirklich funktioniert? Dann mach bei uns dein Hobby zum Beruf.Wir sind ein international tätiges Transport- und Logistikunternehmen mit Sitz ",
+    "link": "https://www.arbeitnow.com/jobs/companies/lifa-logistik-gmbh/ausbildung-zum-fachinformatiker-fur-systemintegration-hof-240539",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "sharepoint"
+    ],
+    "posted_at": "1h ago",
+    "posted_ts": 1796924840000,
+    "budget": "Not specified",
+    "client_country": "Hof",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-ai-engineer-london-423396",
+    "title": "AI Engineer",
+    "description": "AI EngineerLondon (Paddington), 5x days per week in-officeVega is looking for AI-native builders to create the new way that work gets done in private markets.About VegaVega is transforming the way private markets operate. Alternative asset management is one of the most influential forces in the global economy, with ove",
+    "link": "https://www.arbeitnow.co.uk/jobs/companies/vega/ai-engineer-london-423396",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "typescript",
+      "react",
+      "tailwind css",
+      "node.js",
+      "docker",
+      "aws",
+      "s3",
+      "rds",
+      "llm"
+    ],
+    "posted_at": "3h ago",
+    "posted_ts": 1796917220000,
+    "budget": "Not specified",
+    "client_country": "London",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-recruitment-coordinator-6-month-contract-london-474902",
+    "title": "Recruitment Coordinator - 6 month Contract",
+    "description": "About QuantexaQuantexa is a global data and analytics software company that helps organisations make better operational decisions. Our platform delivers Contextual Decision Intelligence: a connected view of internal and external data that shows the relationships between people, places and organisations, so teams can sp",
+    "link": "https://www.arbeitnow.co.uk/jobs/companies/quantexa/recruitment-coordinator-6-month-contract-london-474902",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "outlook"
+    ],
+    "posted_at": "3h ago",
+    "posted_ts": 1796917220000,
+    "budget": "Not specified",
+    "client_country": "London",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-enterprise-account-executive-german-speaking-frankfurt-107456",
+    "title": "Enterprise Account Executive - German Speaking",
+    "description": "Enterprise Account Executive, German SpeakingBase salary of €100-150k, with on-target earnings of 2x base (€200-300k), plus equitySales · Frankfurt · Full-time, HybridElliptic has been tracking down crypto crime since 2013, trusted by banks, businesses, and governments worldwide to keep the financial system safe. Today",
+    "link": "https://www.arbeitnow.com/jobs/companies/elliptic/enterprise-account-executive-german-speaking-frankfurt-107456",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "c"
+    ],
+    "posted_at": "3h ago",
+    "posted_ts": 1796917216000,
+    "budget": "Not specified",
+    "client_country": "Frankfurt",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-customer-success-teilzeit-remote-freelance-festangestellt-berlin-254231",
+    "title": "Customer Success (m/w/d) - Teilzeit - Remote - Freelance/Festangestellt",
+    "description": "100 % Remote · langfristige ZusammenarbeitProviPanda ist ein wachsendes HR-Tech-Startup und die größte Sales-Job-App im DACH-Raum. Mit einem Team aus 15 Leuten wollen wir den Sales-HR-Markt neu denken.Für die Betreuung unserer über 200 aktiven Kunden suchen wir eine freiberufliche Unterstützung im Customer Success mit ",
+    "link": "https://www.arbeitnow.com/jobs/companies/provipanda-gmbh/customer-success-teilzeit-remote-freelance-festangestellt-berlin-254231",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "c",
+      "slack"
+    ],
+    "posted_at": "4h ago",
+    "posted_ts": 1796913081000,
+    "budget": "Not specified",
+    "client_country": "Berlin",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Berlin",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-site-reliability-engineer-sre-agentic-search-london-437758",
+    "title": "Site Reliability Engineer SRE - Agentic Search",
+    "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;About Nebius:&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to",
+    "link": "https://www.arbeitnow.co.uk/jobs/companies/nebius/site-reliability-engineer-sre-agentic-search-london-437758",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "linux",
+      "ai agents"
+    ],
+    "posted_at": "6h ago",
+    "posted_ts": 1796907321000,
+    "budget": "Not specified",
+    "client_country": "London",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-site-reliability-engineer-sre-agentic-search-zurich-400041",
+    "title": "Site Reliability Engineer SRE - Agentic Search",
+    "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;About Nebius:&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to",
+    "link": "https://www.arbeitnow.ch/jobs/companies/nebius/site-reliability-engineer-sre-agentic-search-zurich-400041",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "linux",
+      "ai agents"
+    ],
+    "posted_at": "6h ago",
+    "posted_ts": 1796907321000,
+    "budget": "Not specified",
+    "client_country": "Zurich",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-site-reliability-engineer-sre-agentic-search-amsterdam-155401",
+    "title": "Site Reliability Engineer SRE - Agentic Search",
+    "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;About Nebius:&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to",
+    "link": "https://www.arbeitnow.nl/jobs/companies/nebius/site-reliability-engineer-sre-agentic-search-amsterdam-155401",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "linux",
+      "ai agents"
+    ],
+    "posted_at": "6h ago",
+    "posted_ts": 1796907321000,
+    "budget": "Not specified",
+    "client_country": "Amsterdam",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-sales-development-representative-benelux-amsterdam-435940",
+    "title": "Sales Development Representative - BeNeLux",
+    "description": "monday.com is the AI work platform powering the most ambitious teams. 250,000+ customers across departments use us to bring people, workflows, and AI agents together on one flexible platform where AI doesn't just assist, it executes. We move fast, build things that matter, and foster an ownership-driven culture where y",
+    "link": "https://www.arbeitnow.nl/jobs/companies/mondaycom/sales-development-representative-benelux-amsterdam-435940",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "ai agents",
+      "monday.com"
+    ],
+    "posted_at": "6h ago",
+    "posted_ts": 1796906419000,
+    "budget": "Not specified",
+    "client_country": "Amsterdam (Remote)",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-account-executive-advisory-amsterdam-276526",
+    "title": "Account Executive, Advisory",
+    "description": "Get to know usIdeals is a global B2B SaaS product company recognized as the most highly rated and customer-centric brand in the secure business collaboration market. Trusted by over 2,000,000 users from 300,000 companies globally, we help people run high-stakes processes and make important decisions with less stress, h",
+    "link": "https://www.arbeitnow.nl/jobs/companies/ideals/account-executive-advisory-amsterdam-276526",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "c"
+    ],
+    "posted_at": "9h ago",
+    "posted_ts": 1796895616000,
+    "budget": "Not specified",
+    "client_country": "Amsterdam, Netherlands",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-enterprise-account-executive-switzerland-zurich-465858",
+    "title": "Enterprise Account Executive, Switzerland",
+    "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;At Anaplan, we are a team of innovators focused on optimizing business decision-making through our leading AI-infused scenario planning and analysis platform so our customers can outpace their competition and the market.&lt;/p&gt; &lt;p&gt;What unites Anaplanners acro",
+    "link": "https://www.arbeitnow.ch/jobs/companies/anaplan/enterprise-account-executive-switzerland-zurich-465858",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "c"
+    ],
+    "posted_at": "15h ago",
+    "posted_ts": 1796874920000,
+    "budget": "Not specified",
+    "client_country": "Zurich",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Zurich",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-systeembeheerder-amsterdam-93105",
+    "title": "Systeembeheerder",
+    "description": "Please note that this role is based onsite at our Amsterdam office. Therefore, we will only consider candidates who are able to work from the office accordingly.INDG builds visual production systems for global brands. Our work sits between CGI, 3D production, automation, and enterprise content operations. The systems b",
+    "link": "https://www.arbeitnow.nl/jobs/companies/indg/systeembeheerder-amsterdam-93105",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "linux"
+    ],
+    "posted_at": "15h ago",
+    "posted_ts": 1796873488000,
+    "budget": "Not specified",
+    "client_country": "Amsterdam, Noord-Holland, Netherlands",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
     "id": "arbeitnow-biomechanics-ai-scientist-zurich-245183",
     "title": "Biomechanics & AI Scientist",
     "description": "Company DescriptionKinaxion AG develops intelligent movement analysis tools that help people understand how they move, improve performance, and support healthier movement in daily life, rehabilitation, and sport. By combining video, smart sensing, and AI, Kinaxion turns complex human movement into clear, actionable ins",
@@ -218,6 +471,27 @@
     "is_freelance": true,
     "region_locked": true,
     "region_note": "Zurich, Zürich, Switzerland",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "rok-1138810",
+    "title": "AI Research Engineer (Multi-Modal Agents)",
+    "description": "Join Tether and Shape the Future of Digital FinanceAt Tether, weâre not just building products, weâre pioneering a global financial revolution. Our cutting-edge solutions empower businessesâfrom exchanges and wallets to payment processors and ATMsâto seamlessly integrate reserve-backed tokens across blockchains",
+    "link": "https://remoteOK.com/remote-jobs/remote-ai-research-engineer-multi-modal-agents-tether-operations-limited-1138810",
+    "source": "RemoteOK",
+    "matched_skills": [
+      "python",
+      "pytorch"
+    ],
+    "posted_at": "1d ago",
+    "posted_ts": 1796820019000,
+    "budget": "Not specified",
+    "client_country": "UK Only",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
     "link_validated": true,
     "link_status": "DIRECT"
   },
