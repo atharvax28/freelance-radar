@@ -1,5 +1,91 @@
 [
   {
+    "id": "arbeitnow-data-engineer-london-290379",
+    "title": "Data Engineer",
+    "description": "Help us use technology to make a big green dent in the universe!Kraken powers some of the most innovative global developments in energy.We create the technology that redefines utilities and unlocks a new energy system of the future. By optimising renewable generation, building a more intelligent grid, and empowering ut",
+    "link": "https://www.arbeitnow.co.uk/jobs/companies/kraken/data-engineer-london-290379",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "python",
+      "sql",
+      "etl",
+      "aws"
+    ],
+    "posted_at": "6h ago",
+    "posted_ts": 1797122412000,
+    "budget": "Not specified",
+    "client_country": "London, UK",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-automatisierungsingenieurin-dietlikon-193349",
+    "title": "Automatisierungsingenieur:in",
+    "description": "cross-ING ist ein unabhängiges ISO 9001/13485-zertifiziertes Schweizer Ingenieurunternehmen. Das Unternehmen bietet der Kundschaft eine breite Wissenspalette im Bereich der Produktentwicklung an. cross-ING unterstützt die Kundschaft mit langjähriger Erfahrung und global vernetztem, interdisziplinärem Fachwissen dabei, ",
+    "link": "https://www.arbeitnow.ch/jobs/companies/cross-ing-ag/automatisierungsingenieurin-dietlikon-193349",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "c"
+    ],
+    "posted_at": "9h ago",
+    "posted_ts": 1797111087000,
+    "budget": "Not specified",
+    "client_country": "Dietlikon, Zürich, Schweiz",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-enterprise-account-executive-bern-299123",
+    "title": "Enterprise Account Executive",
+    "description": "Help the world move AI.At Kong, we're building the connectivity layer that brings AI, APIs, and applications together. Our work helps organizations innovate faster, more securely, and more efficiently.We're looking for people who think boldly, lead with purpose, and want to make an impact. If you're ready to take on me",
+    "link": "https://www.arbeitnow.ch/jobs/companies/kong/enterprise-account-executive-bern-299123",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "c"
+    ],
+    "posted_at": "12h ago",
+    "posted_ts": 1797100811000,
+    "budget": "Not specified",
+    "client_country": "Switzerland",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Switzerland",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-remote-founding-product-engineer-ai-full-stack-322115",
+    "title": "Founding Product Engineer, AI & Full-stack",
+    "description": "About the CompanySonder Health is tackling a $25B crisis in hospital operations. Each year, millions of hospitalized patients who are medically ready to leave can't get discharged because coordinating post-acute care (skilled nursing, rehab, home health) is slow and manual. The result: worse patient outcomes, tied-up b",
+    "link": "https://www.arbeitnow.com/jobs/companies/eleve-talent/remote-founding-product-engineer-ai-full-stack-322115",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "typescript",
+      "react",
+      "node.js",
+      "aws"
+    ],
+    "posted_at": "12h ago",
+    "posted_ts": 1797100810000,
+    "budget": "Not specified",
+    "client_country": "Remote",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
     "id": "arbeitnow-remote-test-automation-engineer-146444",
     "title": "Test Automation Engineer (f/m/d)",
     "description": "&lt;p&gt;ecosio is a fast-growing, innovative service company and a leading provider of B2B integration, specialising in electronic data interchange (EDI), Web EDI and e-invoicing. ecosio is part of Vertex, Inc., a leading global provider of indirect tax solutions listed on Nasdaq (VERX).&lt;br&gt;&lt;br&gt;Our brand s",
@@ -415,6 +501,26 @@
     "link_status": "DIRECT"
   },
   {
+    "id": "rok-1138888",
+    "title": "Temporary Power BI Specialist",
+    "description": "The Temp - Power BI Specialist is a part-time temporary independent contractor role that provides project-based support for the development and enhancement of business intelligence reporting solutions, with a primary focus on Microsoft Power BI and Fabric. This role is responsible for building interactive dashboards, d",
+    "link": "https://remoteOK.com/remote-jobs/remote-temporary-power-bi-specialist-lsa-hr-1138888",
+    "source": "RemoteOK",
+    "matched_skills": [
+      "sql"
+    ],
+    "posted_at": "1d ago",
+    "posted_ts": 1797036013000,
+    "budget": "Not specified",
+    "client_country": "US Only",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "US Only",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
     "id": "arbeitnow-software-integration-engineer-c-linux-almelo-460444",
     "title": "Software Integration Engineer (C++/Linux)",
     "description": "At Benchmark, we develop innovative technology solutions that help our customers bring advanced products to market. Our engineers work on complex systems in high-tech environments, contributing to products that require precision, performance, and reliability.To support a strategic software migration and integration pro",
@@ -565,6 +671,47 @@
     "is_freelance": true,
     "region_locked": true,
     "region_note": "Paris",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "rok-1138883",
+    "title": "Executive Business Partner (Executive Assistant)",
+    "description": "Company DescriptionAt Nielsen, we are passionate about our work to power a better media future for all people by providing powerful insights that drive client decisions and deliver extraordinary results. Our talented, global workforce is dedicated to capturing audience engagement with content - wherever and whenever it",
+    "link": "https://remoteOK.com/remote-jobs/remote-executive-business-partner-executive-assistant-the-nielsen-company-1138883",
+    "source": "RemoteOK",
+    "matched_skills": [
+      "c",
+      "slack"
+    ],
+    "posted_at": "1d ago",
+    "posted_ts": 1797021607000,
+    "budget": "Not specified",
+    "client_country": "US Only",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "rok-1138882",
+    "title": "Advertising Content Intern",
+    "description": "OverviewThe Advertising Content Intern will support the day-to-day execution and optimization of Benzinga's advertising content portfolio, partner landing pages, editorial syndication and performance reporting.This role will work closely with the Managing Editor of Advertising Content to develop and execute partner-int",
+    "link": "https://remoteOK.com/remote-jobs/remote-advertising-content-intern-benzinga-1138882",
+    "source": "RemoteOK",
+    "matched_skills": [
+      "a/b testing"
+    ],
+    "posted_at": "1d ago",
+    "posted_ts": 1797020407000,
+    "budget": "Not specified",
+    "client_country": "US Only",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "US Only",
     "link_validated": true,
     "link_status": "DIRECT"
   },
