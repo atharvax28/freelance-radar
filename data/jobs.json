@@ -1,5 +1,55 @@
 [
   {
+    "id": "arbeitnow-fullstack-developer-f-c-brand-payment-freelance-paris-170619",
+    "title": "Fullstack Developer (F# / C#) - Brand Payment - Freelance (W/M/X)",
+    "description": "Pioneer of online flash sales since 2001 and key player in European e-commerce, Veepee collaborates with over 7,000 brands to offer highly discounted products available for a limited time. Operating across various sectors, including fashion, home, wine, travel or beauty... Veepee achieved a turnover of 3.3 billion euro",
+    "link": "https://www.arbeitnow.fr/jobs/companies/veepee/fullstack-developer-f-c-brand-payment-freelance-paris-170619",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "javascript",
+      "typescript",
+      "sql",
+      "c",
+      "microservices",
+      "postgresql",
+      "git",
+      "ci/cd"
+    ],
+    "posted_at": "3h ago",
+    "posted_ts": 1797229664000,
+    "budget": "Not specified",
+    "client_country": "Paris",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Paris",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-cloud-and-platform-engineer-zurich-57161",
+    "title": "Cloud and Platform Engineer",
+    "description": "For a renowned Swiss bank in Zurich, we are looking for an experienced cloud and platform engineer. You will provision and run platform services as code, depending on the team, with a focus on Entra ID automation, a data platform on Azure or a Kafka platform on Kubernetes.Your tasksProvision platform services with infr",
+    "link": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/cloud-and-platform-engineer-zurich-57161",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "python",
+      "docker",
+      "git",
+      "ci/cd"
+    ],
+    "posted_at": "9h ago",
+    "posted_ts": 1797208294000,
+    "budget": "Not specified",
+    "client_country": "Zurich, Zürich, Switzerland",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Zurich, Zürich, Switzerland",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
     "id": "arbeitnow-trading-data-software-engineer-amsterdam-163950",
     "title": "Trading Data Software Engineer",
     "description": "&lt;p&gt;At IMC, technology is not a department; it’s at the heart of everything we do. Developed in house, our innovative software makes millions of trading decisions daily, and we win by making better and faster decisions than our competition.&lt;/p&gt; &lt;p&gt;IMC’s Amsterdam-based Global VMM Data team works on a c",
