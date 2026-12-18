@@ -1,5 +1,136 @@
 [
   {
+    "id": "arbeitnow-solution-consultant-175765",
+    "title": "Solution Consultant",
+    "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p data-start=&quot;734&quot; data-end=&quot;1060&quot;&gt;At OneStream, we&#39;re on a mission to empower every Finance organization and professional to exceed their potential. Our global teams span continents, cultures, and time zones, united by a shared purpose as we bui",
+    "link": "https://www.arbeitnow.fr/jobs/companies/onestream/solution-consultant-175765",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "c"
+    ],
+    "posted_at": "1h ago",
+    "posted_ts": 1797555327000,
+    "budget": "Not specified",
+    "client_country": "On-site",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-remote-account-executive-new-business-french-market-based-in-barcelona-288298",
+    "title": "Account Executive New Business, French Market (based in Barcelona)",
+    "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;ABOUT US&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;In more than ten countries around the world, The Knot Worldwide champions the power of celebration. Our global family of brands provide best-in-class products, services and content to take celebration planning f",
+    "link": "https://www.arbeitnow.fr/jobs/companies/theknotworldwide/remote-account-executive-new-business-french-market-based-in-barcelona-288298",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "canva"
+    ],
+    "posted_at": "1h ago",
+    "posted_ts": 1797555325000,
+    "budget": "Not specified",
+    "client_country": "Remote",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-autonomy-engineer-intern-simulation-robotics-2027-zurich-98157",
+    "title": "Autonomy Engineer Intern, Simulation & Robotics, 2027 (Zurich)",
+    "description": "Skydio is the leading US drone company and the world leader in autonomous flight, the key technology for the future of drones and aerial mobility. The Skydio team combines deep expertise in artificial intelligence, best-in-class hardware and software product development, operational excellence, and customer obsession t",
+    "link": "https://www.arbeitnow.ch/jobs/companies/skydio/autonomy-engineer-intern-simulation-robotics-2027-zurich-98157",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "python",
+      "c",
+      "c++",
+      "system design",
+      "algorithms"
+    ],
+    "posted_at": "1h ago",
+    "posted_ts": 1797554429000,
+    "budget": "Not specified",
+    "client_country": "Zurich, Switzerland",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Zurich, Switzerland",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-autonomy-engineer-intern-reinforcement-learning-2027-zurich-373150",
+    "title": "Autonomy Engineer Intern, Reinforcement Learning, 2027 (Zurich)",
+    "description": "Skydio is the leading US drone company and the world leader in autonomous flight, the key technology for the future of drones and aerial mobility. The Skydio team combines deep expertise in artificial intelligence, best-in-class hardware and software product development, operational excellence, and customer obsession t",
+    "link": "https://www.arbeitnow.ch/jobs/companies/skydio/autonomy-engineer-intern-reinforcement-learning-2027-zurich-373150",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "python",
+      "c",
+      "c++",
+      "pytorch"
+    ],
+    "posted_at": "1h ago",
+    "posted_ts": 1797554429000,
+    "budget": "Not specified",
+    "client_country": "Zurich, Switzerland",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Zurich, Switzerland",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-junior-forward-deployed-engineer-paris-77284",
+    "title": "Junior Forward Deployed Engineer",
+    "description": "ScorePlay is the AI-powered media infrastructure for sports, built to automate the content operations behind the world’s biggest sports organizations. We work with 350+ leagues, competitions, teams and broadcasters – including NBA and NFL teams, Premier League, LaLiga and Ligue 1 clubs, leading bodies like UEFA and FIB",
+    "link": "https://www.arbeitnow.fr/jobs/companies/scoreplay/junior-forward-deployed-engineer-paris-77284",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "python",
+      "javascript",
+      "bash",
+      "ai agents"
+    ],
+    "posted_at": "1h ago",
+    "posted_ts": 1797554428000,
+    "budget": "Not specified",
+    "client_country": "Paris office",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Paris office",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-product-experience-designer-ux-london-37349",
+    "title": "Product Experience Designer (UX)",
+    "description": "What we are building at ConveoConveo is the AI research platform enabling fast, affordable, and high-quality consumer and B2B research. Global brands like Unilever, Google and Orange use our AI video interviewer to generate insights across marketing and product teams.Traditional research is slow, expensive and superfic",
+    "link": "https://www.arbeitnow.co.uk/jobs/companies/conveo/product-experience-designer-ux-london-37349",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "ai agents",
+      "prototyping"
+    ],
+    "posted_at": "1h ago",
+    "posted_ts": 1797554422000,
+    "budget": "Not specified",
+    "client_country": "London",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
     "id": "arbeitnow-remote-ai-product-engineer-85443",
     "title": "AI Product Engineer",
     "description": "What is Finary?Money is broken: most people’s wealth sits in products they did not choose, with fees they cannot see. We are putting a private banker in everyone’s pocket, with the same quality of advice for a €10K saver and a €10M client. Mounir launched Finary in 2021, and more than 1M people now track their wealth w",
@@ -773,6 +904,26 @@
     "is_freelance": true,
     "region_locked": true,
     "region_note": "London, Mayfair",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "rok-1139068",
+    "title": "Strategic Account Executive (Hunter)",
+    "description": "Come join a company who is a key leader in the industry scaling the next core commerce infrastructure and on the path from $100M to $500M! Founded in 2012, Salsify helps brand manufacturers, distributors, and retailers in over 80 countries collaborate to win on the digital shelf. As the market leader globally, our prod",
+    "link": "https://remoteOK.com/remote-jobs/remote-strategic-account-executive-hunter-salsify-1139068",
+    "source": "RemoteOK",
+    "matched_skills": [
+      "c"
+    ],
+    "posted_at": "1d ago",
+    "posted_ts": 1797468007000,
+    "budget": "Not specified",
+    "client_country": "US Only",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "US Only",
     "link_validated": true,
     "link_status": "DIRECT"
   },
