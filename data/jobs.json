@@ -1,5 +1,45 @@
 [
   {
+    "id": "arbeitnow-quantitative-trader-amsterdam-184287",
+    "title": "Quantitative Trader",
+    "description": "BlockTech is hiring a Quantitative Trader to join its options trading team in Amsterdam. In this role, you'll take ownership of our trading systems and bring new direction to the desk.We trade crypto derivatives and spot markets across global venues, 24/7. Our traders don't just watch the systems. They own them end-to-",
+    "link": "https://www.arbeitnow.nl/jobs/companies/blocktech/quantitative-trader-amsterdam-184287",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "python"
+    ],
+    "posted_at": "3h ago",
+    "posted_ts": 1797694817000,
+    "budget": "Not specified",
+    "client_country": "Amsterdam",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-junior-quantitative-trader-amsterdam-462150",
+    "title": "Junior Quantitative Trader",
+    "description": "BlockTech is hiring a Junior Quantitative Trader to join its options trading team in Amsterdam. In this role, you'll help run and improve the systems that trade our capital.We trade crypto derivatives and spot markets across global venues, 24/7. Our traders don't just watch the systems. They own them end-to-end.About B",
+    "link": "https://www.arbeitnow.nl/jobs/companies/blocktech/junior-quantitative-trader-amsterdam-462150",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "python"
+    ],
+    "posted_at": "3h ago",
+    "posted_ts": 1797694817000,
+    "budget": "Not specified",
+    "client_country": "Amsterdam",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
     "id": "arbeitnow-ai-sharks-applied-ai-analytics-early-careers-london-63637",
     "title": "AI/Sharks Applied AI & Analytics (Early Careers)",
     "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;&lt;span data-contrast=&quot;auto&quot;&gt;About Us&lt;/span&gt;&lt;/strong&gt;&lt;span data-ccp-props=&quot;{&amp;quot;134233117&amp;quot;:false,&amp;quot;134233118&amp;quot;:false,&amp;quot;335559738&amp;quot;:0,&amp;quot;335559739&amp;quot;:280}&quot;",
@@ -34,6 +74,90 @@
     "posted_ts": 1797684014000,
     "budget": "Not specified",
     "client_country": "Hamburg or Berlin",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "jobicy-169998",
+    "title": "Enterprise Sales Engineer - Central",
+    "description": "Chainguard is the trusted source for open source. By delivering hardened, secure, and production-ready builds of all the open source software engineers and AI agents rely on, Chainguard helps organizations build faster, stay compliant, and eliminate risk. Our customers include Fortune 500 enterprises and global industr",
+    "link": "https://jobicy.com/jobs/169998-enterprise-sales-engineer-central",
+    "source": "Jobicy",
+    "matched_skills": [
+      "ai agents",
+      "canva"
+    ],
+    "posted_at": "6h ago",
+    "posted_ts": 1797680807000,
+    "budget": "Not specified",
+    "client_country": "USA",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "jobicy-169995",
+    "title": "Enterprise Business Development Representative, West",
+    "description": "Chainguard is the trusted source for open source. By delivering hardened, secure, and production-ready builds of all the open source software engineers and AI agents rely on, Chainguard helps organizations build faster, stay compliant, and eliminate risk. Our customers include Fortune 500 enterprises and global industr",
+    "link": "https://jobicy.com/jobs/169995-enterprise-business-development-representative-west",
+    "source": "Jobicy",
+    "matched_skills": [
+      "ai agents",
+      "canva"
+    ],
+    "posted_at": "6h ago",
+    "posted_ts": 1797680775000,
+    "budget": "Not specified",
+    "client_country": "USA",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "jobicy-169993",
+    "title": "Enterprise Business Development Representative - Canada",
+    "description": "Chainguard is the trusted source for open source. By delivering hardened, secure, and production-ready builds of all the open source software engineers and AI agents rely on, Chainguard helps organizations build faster, stay compliant, and eliminate risk. Our customers include Fortune 500 enterprises and global industr",
+    "link": "https://jobicy.com/jobs/169993-enterprise-business-development-representative-canada",
+    "source": "Jobicy",
+    "matched_skills": [
+      "ai agents",
+      "canva"
+    ],
+    "posted_at": "6h ago",
+    "posted_ts": 1797680769000,
+    "budget": "Not specified",
+    "client_country": "Canada",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "jobicy-169989",
+    "title": "Enterprise Account Executive - TOLA",
+    "description": "Chainguard is the trusted source for open source. By delivering hardened, secure, and production-ready builds of all the open source software engineers and AI agents rely on, Chainguard helps organizations build faster, stay compliant, and eliminate risk. Our customers include Fortune 500 enterprises and global industr",
+    "link": "https://jobicy.com/jobs/169989-enterprise-account-executive-tola-3",
+    "source": "Jobicy",
+    "matched_skills": [
+      "ai agents",
+      "canva"
+    ],
+    "posted_at": "6h ago",
+    "posted_ts": 1797680721000,
+    "budget": "Not specified",
+    "client_country": "USA",
     "status": "Discovered",
     "is_freelance": false,
     "region_locked": false,
@@ -18061,6 +18185,27 @@
     "link_status": "DIRECT"
   },
   {
+    "id": "wwr-ritual-ecosystem-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+    "title": "Ritual: Ecosystem Engineer",
+    "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0171/7560/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt; &lt;p&gt; &lt;strong&gt;Headquarters:&lt;/strong&gt; Remote &lt;/p&gt; &lt;div class=\"content-intro\"&gt;&lt;h3&gt;About Ritual&amp;nbsp;&lt;/h3&gt; &lt;p&gt;Ritual",
+    "link": "https://weworkremotely.com/remote-jobs/ritual-ecosystem-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+    "source": "WeWorkRemotely",
+    "matched_skills": [
+      "python",
+      "typescript"
+    ],
+    "posted_at": "29d ago",
+    "posted_ts": 1795199501000,
+    "budget": "Not specified",
+    "client_country": "Remote",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
     "id": "arbeitnow-expert-ict-architekt-digital-onboarding-refnr-48359-zurich-30165",
     "title": "Expert ICT-Architekt (m/w/d) - Digital Onboarding  (Ref.Nr.: 48359)",
     "description": "Für ein langfristiges Projekt bei unserem Kunden in Bern (mit Remote-Anteil), suchen wir einen Expert ICT-Architekt (m/w/d) – Digital Onboarding. Key FactsStart: 01.01.2027Dauer: Nicht bekanntAuslastung: 100 %Einsatzart: Einsatzort: Kanton ZürichEinsatzland: SchweizIhre Aufgaben• Die Architektur einer neuen Plattform f",
@@ -18077,6 +18222,31 @@
     "is_freelance": true,
     "region_locked": true,
     "region_note": "Zürich",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "wwr-sitecare-wordpress-developer-1?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+    "title": "SiteCare: WordPress Developer",
+    "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0171/6917/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt; &lt;p&gt; &lt;strong&gt;Headquarters:&lt;/strong&gt; United States &lt;br /&gt;&lt;strong&gt;URL:&lt;/strong&gt; &lt;a href=\"https://sitecare.com\"&gt;https://sitec",
+    "link": "https://weworkremotely.com/remote-jobs/sitecare-wordpress-developer-1?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+    "source": "WeWorkRemotely",
+    "matched_skills": [
+      "javascript",
+      "react",
+      "redis",
+      "git",
+      "figma",
+      "slack"
+    ],
+    "posted_at": "29d ago",
+    "posted_ts": 1795194142000,
+    "budget": "Not specified",
+    "client_country": "Remote",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": false,
+    "region_note": "",
     "link_validated": true,
     "link_status": "DIRECT"
   },
