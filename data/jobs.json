@@ -1,5 +1,68 @@
 [
   {
+    "id": "arbeitnow-ai-sharks-applied-ai-analytics-early-careers-london-63637",
+    "title": "AI/Sharks Applied AI & Analytics (Early Careers)",
+    "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;&lt;span data-contrast=&quot;auto&quot;&gt;About Us&lt;/span&gt;&lt;/strong&gt;&lt;span data-ccp-props=&quot;{&amp;quot;134233117&amp;quot;:false,&amp;quot;134233118&amp;quot;:false,&amp;quot;335559738&amp;quot;:0,&amp;quot;335559739&amp;quot;:280}&quot;",
+    "link": "https://www.arbeitnow.co.uk/jobs/companies/sharkninjaoperatingllc/ai-sharks-applied-ai-analytics-early-careers-london-63637",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "python",
+      "sql"
+    ],
+    "posted_at": "1h ago",
+    "posted_ts": 1797684917000,
+    "budget": "Not specified",
+    "client_country": "London",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "London",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-api-consultant-technical-sales-hamburg-or-berlin-185330",
+    "title": "API Consultant - Technical Sales (m/f/d)",
+    "description": "At Statista, we’re all about facts and data, for we are the world's leading business data platform. By providing reliable and easy-to-use data as well as various data analytics products and services, we empower people worldwide to make fact-based decisions.Founded in Hamburg in 2007, we have quickly grown into a global",
+    "link": "https://www.arbeitnow.com/jobs/companies/statista/api-consultant-technical-sales-hamburg-or-berlin-185330",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "c",
+      "rest apis"
+    ],
+    "posted_at": "1h ago",
+    "posted_ts": 1797684014000,
+    "budget": "Not specified",
+    "client_country": "Hamburg or Berlin",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-enterprise-account-executive-benelux-amsterdam-494564",
+    "title": "Enterprise Account Executive - BeNeLux",
+    "description": "monday.com is the AI work platform powering the most ambitious teams. 250,000+ customers across departments use us to bring people, workflows, and AI agents together on one flexible platform where AI doesn't just assist, it executes. We move fast, build things that matter, and foster an ownership-driven culture where y",
+    "link": "https://www.arbeitnow.nl/jobs/companies/mondaycom/enterprise-account-executive-benelux-amsterdam-494564",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "ai agents",
+      "monday.com"
+    ],
+    "posted_at": "4h ago",
+    "posted_ts": 1797673213000,
+    "budget": "Not specified",
+    "client_country": "Amsterdam (Remote)",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
     "id": "arbeitnow-remote-sales-engineer-emea-439093",
     "title": "Sales Engineer (EMEA)",
     "description": "About UsConstructor.io powers product search and discovery for some of the largest retailers in the world. We serve billions of requests every week, and you've probably seen our results somewhere and used our product without knowing it. We differentiate ourselves by focusing on metrics over features, and reinventing se",
@@ -727,6 +790,50 @@
     "link_status": "DIRECT"
   },
   {
+    "id": "rok-1139237",
+    "title": "Full Stack Engineer III - Infrastructure team (Remote)",
+    "description": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We work on large scale ",
+    "link": "https://remoteOK.com/remote-jobs/remote-full-stack-engineer-iii-infrastructure-team-remote-crowdstrike-1139237",
+    "source": "RemoteOK",
+    "matched_skills": [
+      "javascript",
+      "typescript",
+      "docker",
+      "linux",
+      "ci/cd"
+    ],
+    "posted_at": "1d ago",
+    "posted_ts": 1797602412000,
+    "budget": "Not specified",
+    "client_country": "US Only",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "rok-1139234",
+    "title": "SDE - Customer Engineering | Automation Testing - Selenium | Pre-sales & Post-sales",
+    "description": "Who are we and what do we do?BrowserStack is the worldâs leading cloud-based software testing platform, empowering over 50,000 customersâincluding Amazon, Microsoft, Meta, and Googleâto deliver high-quality software at speed. Founded in 2011 by Ritesh Arora and Nakul Aggarwal, the company has grown to support mor",
+    "link": "https://remoteOK.com/remote-jobs/remote-sde-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1139234",
+    "source": "RemoteOK",
+    "matched_skills": [
+      "selenium"
+    ],
+    "posted_at": "1d ago",
+    "posted_ts": 1797598808000,
+    "budget": "Not specified",
+    "client_country": "Asia",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
     "id": "arbeitnow-full-stack-engineer-frontend-focus-karlsruhe-baden-wurttemberg-munchen-bavaria-499004",
     "title": "Full Stack Engineer – Frontend Focus (m/f/d)",
     "description": "&lt;p&gt;&lt;span data-contrast=&quot;auto&quot;&gt;At Alpine Eagle,&amp;nbsp;we’re&amp;nbsp;building the future of counter-drone&amp;nbsp;defence.&amp;nbsp;We’re&amp;nbsp;a fast-growing, international deep-tech company working at the intersection of aerospace engineering,&amp;nbsp;defence&amp;nbsp;systems, and machine",
@@ -996,6 +1103,27 @@
     "is_freelance": false,
     "region_locked": false,
     "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "rok-1139221",
+    "title": "Enterprise Account Executive",
+    "description": "About the job:Come make an impact on the success of Red Hat's business. The Red Hat Central Enterprise team is looking for an Account Executive to join us in the Central region, preferably in the Dallas/Fort Worth area. In this role, you will be assigned specific accounts based in the area and work to gain a better und",
+    "link": "https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-red-hat-1139221",
+    "source": "RemoteOK",
+    "matched_skills": [
+      "c",
+      "linux"
+    ],
+    "posted_at": "1d ago",
+    "posted_ts": 1797585607000,
+    "budget": "Not specified",
+    "client_country": "US Only",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "US Only",
     "link_validated": true,
     "link_status": "DIRECT"
   },
