@@ -1,5 +1,45 @@
 [
   {
+    "id": "arbeitnow-medecin-generaliste-alan-precision-anywhere-in-france-11078",
+    "title": "Médecin Généraliste - Alan Précision 🩸",
+    "description": "🐻 Qui est Alan ?En France, des millions de personnes renoncent aux soins faute de temps, d'accès ou de moyens. Alan est né pour changer ça — en combinant assurance santé et clinique virtuelle dans une seule application pour devenir un vrai partenaire santé.La Clinique Alan réunit plus de 120 professionnels de santé di",
+    "link": "https://www.arbeitnow.fr/jobs/companies/alan/medecin-generaliste-alan-precision-anywhere-in-france-11078",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "c"
+    ],
+    "posted_at": "3h ago",
+    "posted_ts": 1797748813000,
+    "budget": "Not specified",
+    "client_country": "Anywhere in France",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-team-assistant-tax-and-accounting-berlin-396803",
+    "title": "Team Assistant - Tax and Accounting (f/m/d)",
+    "description": "bunch is building the backbone of private markets. We are enabling next-gen fund operations with one integrated system that combines secure data infrastructure, AI-powered workflows and expert fund services. If you value ownership, growth through real responsibility, and working with a thoughtful, ambitious team, this ",
+    "link": "https://www.arbeitnow.com/jobs/companies/bunch/team-assistant-tax-and-accounting-berlin-396803",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "slack"
+    ],
+    "posted_at": "3h ago",
+    "posted_ts": 1797748811000,
+    "budget": "Not specified",
+    "client_country": "Berlin",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Berlin",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
     "id": "arbeitnow-technical-recruiter-london-277152",
     "title": "Technical Recruiter",
     "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;a href=&quot;https://fin.ai/&quot;&gt;Fin&lt;/a&gt;, now part of Salesforce, is on a mission to help businesses provide perfect customer experiences.&lt;/p&gt; &lt;p&gt;Our AI Agent Fin is the highest-performing AI Customer Agent on the market today, enabling busi",
@@ -393,6 +433,29 @@
     "posted_ts": 1797680721000,
     "budget": "Not specified",
     "client_country": "USA",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "rok-1139276",
+    "title": "Software Engineer III - AI SDLC Engineer (Remote)",
+    "description": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We work on large scale ",
+    "link": "https://remoteOK.com/remote-jobs/remote-software-engineer-iii-ai-sdlc-engineer-remote-crowdstrike-1139276",
+    "source": "RemoteOK",
+    "matched_skills": [
+      "python",
+      "llm",
+      "ai agents",
+      "a/b testing"
+    ],
+    "posted_at": "1d ago",
+    "posted_ts": 1797674407000,
+    "budget": "Not specified",
+    "client_country": "US Only",
     "status": "Discovered",
     "is_freelance": false,
     "region_locked": false,
@@ -18012,6 +18075,50 @@
     "is_freelance": true,
     "region_locked": true,
     "region_note": "Zürich",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "wwr-ritual-growth-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+    "title": "Ritual: Growth Engineer",
+    "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0171/7560/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt; &lt;p&gt; &lt;strong&gt;Headquarters:&lt;/strong&gt; Remote &lt;/p&gt; &lt;div class=\"content-intro\"&gt;&lt;h3&gt;About Ritual&amp;nbsp;&lt;/h3&gt; &lt;p&gt;Ritual",
+    "link": "https://weworkremotely.com/remote-jobs/ritual-growth-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+    "source": "WeWorkRemotely",
+    "matched_skills": [
+      "python",
+      "typescript",
+      "aws"
+    ],
+    "posted_at": "29d ago",
+    "posted_ts": 1795240965000,
+    "budget": "Not specified",
+    "client_country": "Remote",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "wwr-ritual-frontend-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+    "title": "Ritual: Frontend Engineer",
+    "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0171/7560/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt; &lt;p&gt; &lt;strong&gt;Headquarters:&lt;/strong&gt; Remote &lt;/p&gt; &lt;div class=\"content-intro\"&gt;&lt;h3&gt;About Ritual&amp;nbsp;&lt;/h3&gt; &lt;p&gt;Ritual",
+    "link": "https://weworkremotely.com/remote-jobs/ritual-frontend-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+    "source": "WeWorkRemotely",
+    "matched_skills": [
+      "typescript",
+      "react",
+      "linux"
+    ],
+    "posted_at": "29d ago",
+    "posted_ts": 1795240965000,
+    "budget": "Not specified",
+    "client_country": "Remote",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
     "link_validated": true,
     "link_status": "DIRECT"
   },
