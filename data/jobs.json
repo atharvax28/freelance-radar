@@ -1,5 +1,91 @@
 [
   {
+    "id": "arbeitnow-product-builder-uk-38363",
+    "title": "Product Builder",
+    "description": "About KyraKyra is an enterprise influencer marketing platform working with brands like SharkNinja, Coach, H&amp;M, Ray-Ban, and Converse. Our platform manages the full lifecycle — creator discovery, campaign management, content review, payments, analytics, and AI-powered intelligence across TikTok, Instagram, and YouTu",
+    "link": "https://www.arbeitnow.co.uk/jobs/companies/kyra/product-builder-uk-38363",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "python",
+      "typescript",
+      "react",
+      "next.js",
+      "aws",
+      "vercel",
+      "llm"
+    ],
+    "posted_at": "2h ago",
+    "posted_ts": 1797716420000,
+    "budget": "Not specified",
+    "client_country": "UK",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "UK",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-sales-development-representative-french-speaking-london-492430",
+    "title": "Sales Development Representative (French Speaking)",
+    "description": "About LiveKitLiveKit is the default infrastructure layer for real-time AI, the platform that gives AI the ability to see, hear, and speak. From powering voice for millions of ChatGPT users to enabling drone teleoperation at Skydio and serving as the backbone for roughly 25% of 911 emergency calls in the U.S., LiveKit h",
+    "link": "https://www.arbeitnow.co.uk/jobs/companies/livekit/sales-development-representative-french-speaking-london-492430",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "webrtc"
+    ],
+    "posted_at": "2h ago",
+    "posted_ts": 1797716420000,
+    "budget": "Not specified",
+    "client_country": "London (Remote)",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-sales-development-representative-german-speaking-london-99586",
+    "title": "Sales Development Representative (German Speaking)",
+    "description": "About LiveKitLiveKit is the default infrastructure layer for real-time AI, the platform that gives AI the ability to see, hear, and speak. From powering voice for millions of ChatGPT users to enabling drone teleoperation at Skydio and serving as the backbone for roughly 25% of 911 emergency calls in the U.S., LiveKit h",
+    "link": "https://www.arbeitnow.co.uk/jobs/companies/livekit/sales-development-representative-german-speaking-london-99586",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "webrtc"
+    ],
+    "posted_at": "2h ago",
+    "posted_ts": 1797716420000,
+    "budget": "Not specified",
+    "client_country": "London (Remote)",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-sales-development-representative-london-121151",
+    "title": "Sales Development Representative",
+    "description": "About LiveKitLiveKit is the default infrastructure layer for real-time AI, the platform that gives AI the ability to see, hear, and speak. From powering voice for millions of ChatGPT users to enabling drone teleoperation at Skydio and serving as the backbone for roughly 25% of 911 emergency calls in the U.S., LiveKit h",
+    "link": "https://www.arbeitnow.co.uk/jobs/companies/livekit/sales-development-representative-london-121151",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "webrtc"
+    ],
+    "posted_at": "2h ago",
+    "posted_ts": 1797716420000,
+    "budget": "Not specified",
+    "client_country": "London (Remote)",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
     "id": "arbeitnow-liveuse-tiktok-shop-bijoux-freelance-teletravail-paris-89633",
     "title": "Liveuse TikTok Shop – Bijoux (freelance, télétravail)",
     "description": "Les Bijoux de PalomaPaloma, c'est une marque de bijoux en plaqué or 18 carats, argent 925 et acier inoxydable : bagues, colliers, bracelets, dont notre best-seller, la bague anti-stress. On lance nos lives de vente sur TikTok Shop France et on cherche la voix et le visage de ces lives.Ta missionAnimer 35 h de lives par",
