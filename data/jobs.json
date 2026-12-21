@@ -320,6 +320,28 @@
     "link_status": "DIRECT"
   },
   {
+    "id": "rok-1139298",
+    "title": "Backend Engineer III, User Safety",
+    "description": "Reddit is a community of communities. Itâs built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily",
+    "link": "https://remoteOK.com/remote-jobs/remote-backend-engineer-iii-user-safety-reddit-1139298",
+    "source": "RemoteOK",
+    "matched_skills": [
+      "python",
+      "feature engineering",
+      "a/b testing"
+    ],
+    "posted_at": "1d ago",
+    "posted_ts": 1797729607000,
+    "budget": "Not specified",
+    "client_country": "US Only",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "US Only",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
     "id": "arbeitnow-site-reliability-engineer-gpu-cluster-qualification-performance-amsterdam-312386",
     "title": "Site Reliability Engineer - GPU Cluster Qualification & Performance",
     "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;About Nebius:&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to",
