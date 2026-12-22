@@ -1,5 +1,175 @@
 [
   {
+    "id": "arbeitnow-sales-development-representative-london-26921",
+    "title": "Sales Development Representative",
+    "description": "monday.com is building the AI work platform that not only helps manage and orchestrate work, but also does the work for you. Over 250,000 customers across departments worldwide use monday.com to bring people, workflows, and AI agents together on one flexible platform, where AI doesn't just assist, it executes. From wor",
+    "link": "https://www.arbeitnow.co.uk/jobs/companies/mondaycom/sales-development-representative-london-26921",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "ai agents",
+      "monday.com"
+    ],
+    "posted_at": "2h ago",
+    "posted_ts": 1797975613000,
+    "budget": "Not specified",
+    "client_country": "London",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-finance-engineer-berlin-303573",
+    "title": "Finance Engineer",
+    "description": "Your missionYou’ll build Lyceum’s finance engine: the systems, integrations and automations that move our money and keep our books right. Working directly with our Head of Finance, you’ll turn invoicing, payables, payments, reconciliations and the monthly close into code-driven workflows, with a clear human check where",
+    "link": "https://www.arbeitnow.com/jobs/companies/lyceum/finance-engineer-berlin-303573",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "python",
+      "sql"
+    ],
+    "posted_at": "2h ago",
+    "posted_ts": 1797975611000,
+    "budget": "Not specified",
+    "client_country": "Berlin",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Berlin",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-enterprise-deployment-strategist-berlin-74925",
+    "title": "Enterprise Deployment Strategist",
+    "description": "about ustelli is an applied AI company that helps businesses build, deploy, and improve customer-facing agents.Every 10 minutes, 18 million conversations happen between businesses and consumers around the world.For decades, the consumer side of those conversations sucked: long queues, robotic menus, repeated explanatio",
+    "link": "https://www.arbeitnow.com/jobs/companies/telli/enterprise-deployment-strategist-berlin-74925",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "c",
+      "ai agents"
+    ],
+    "posted_at": "2h ago",
+    "posted_ts": 1797975611000,
+    "budget": "Not specified",
+    "client_country": "Berlin",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Berlin",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-ai-research-engineer-agentic-reinforcement-learning-100-remote-worldwide-united-kindom-200582",
+    "title": "AI Research Engineer (Agentic Reinforcement Learning) - 100% Remote Worldwide",
+    "description": "Join Tether and Shape the Future of Digital FinanceAt Tether, we’re not just building products, we’re pioneering a global financial revolution. Our cutting-edge solutions empower businesses—from exchanges and wallets to payment processors and ATMs—to seamlessly integrate reserve-backed tokens across blockchains. By har",
+    "link": "https://www.arbeitnow.co.uk/jobs/companies/tether-operations-limited/ai-research-engineer-agentic-reinforcement-learning-100-remote-worldwide-united-kindom-200582",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "pytorch",
+      "nlp",
+      "ai agents",
+      "algorithms"
+    ],
+    "posted_at": "2h ago",
+    "posted_ts": 1797975093000,
+    "budget": "Not specified",
+    "client_country": "Remote job",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-remote-enterprise-account-executive-emea-450703",
+    "title": "Enterprise Account Executive (EMEA)",
+    "description": "Are you ready to embark on a career that truly affects people around the world? Trulioo invites you to be a catalyst for change in the dynamic realm of digital identity verification. As the global front-runner in our industry, we are redefining how businesses grow, innovate and comply online.Picture yourself at the for",
+    "link": "https://www.arbeitnow.com/jobs/companies/trulioo/remote-enterprise-account-executive-emea-450703",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "c"
+    ],
+    "posted_at": "5h ago",
+    "posted_ts": 1797964821000,
+    "budget": "Not specified",
+    "client_country": "Remote",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-founding-deployment-strategist-london-363289",
+    "title": "Founding Deployment Strategist - London",
+    "description": "Building a More Resilient WorldWhen things go wrong, insurance has one job: get people and businesses back on their feet. Too often, it doesn't. At ClaimSorted, we're changing that, and building a more resilient world where people and businesses have the confidence to go after bigger opportunities.We're creating the co",
+    "link": "https://www.arbeitnow.co.uk/jobs/companies/claimsorted/founding-deployment-strategist-london-363289",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "embedded"
+    ],
+    "posted_at": "5h ago",
+    "posted_ts": 1797964814000,
+    "budget": "Not specified",
+    "client_country": "London",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "London",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-ai-research-engineer-applied-ai-garching-bei-munchen-366623",
+    "title": "AI Research Engineer - Applied AI",
+    "description": "About usWe are building a global leader in physical AI, anchored in Europe’s strongest robotics heritage. Founded by entrepreneurs with backgrounds in scaling digital products and advanced robotics, the team is bolstered by senior leadership from top-tier AI research labs and industrial tech companies.Driven by a missi",
+    "link": "https://www.arbeitnow.com/jobs/companies/vesoma/ai-research-engineer-applied-ai-garching-bei-munchen-366623",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "python",
+      "c",
+      "c++",
+      "pytorch",
+      "prototyping"
+    ],
+    "posted_at": "5h ago",
+    "posted_ts": 1797964811000,
+    "budget": "Not specified",
+    "client_country": "Munich",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-remote-cloud-platform-engineer-betrieb-bonn-486301",
+    "title": "Cloud Platform Engineer - Betrieb (m/w/d)",
+    "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktuell suchen wir für einen unserer Kunden eine:n Cloud Platfor",
+    "link": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-platform-engineer-betrieb-bonn-486301",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "bash"
+    ],
+    "posted_at": "5h ago",
+    "posted_ts": 1797964292000,
+    "budget": "Not specified",
+    "client_country": "Homeoffice",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Homeoffice",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
     "id": "arbeitnow-talent-acquisition-officer-lyon-498663",
     "title": "Talent Acquisition Officer (H/F/X) - Lyon",
     "description": "Handicap International / Humanité &amp; Inclusion (HI) est une association de solidarité internationale indépendante et impartiale, qui intervient dans les situations de pauvreté et d’exclusion, de conflits et de catastrophes. Œuvrant aux côtés des personnes handicapées et vulnérabilisées, elle agit et témoigne pour ré",
