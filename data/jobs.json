@@ -1,5 +1,240 @@
 [
   {
+    "id": "arbeitnow-stage-plaidoyer-et-media-paris-64443",
+    "title": "STAGE - Plaidoyer et Média",
+    "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;div class=&quot;content-intro&quot;&gt; &lt;p&gt;&lt;strong&gt;&lt;u&gt;ABOUT THE ONE CAMPAIGN&lt;/u&gt;&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;ONE is a global, nonpartisan organization fighting for a more just world by demanding the investments needed to create economic opport",
+    "link": "https://www.arbeitnow.fr/jobs/companies/onecampaign/stage-plaidoyer-et-media-paris-64443",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "outlook"
+    ],
+    "posted_at": "3h ago",
+    "posted_ts": 1798052131000,
+    "budget": "Not specified",
+    "client_country": "Paris",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-data-analyst-amsterdam-353130",
+    "title": "Data Analyst",
+    "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;About Nebius:&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to",
+    "link": "https://www.arbeitnow.nl/jobs/companies/nebius/data-analyst-amsterdam-353130",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "python",
+      "sql",
+      "etl",
+      "ai agents"
+    ],
+    "posted_at": "3h ago",
+    "posted_ts": 1798052130000,
+    "budget": "Not specified",
+    "client_country": "Amsterdam",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-ai-engineer-uk-london-uk-393814",
+    "title": "AI Engineer, UK",
+    "description": "About Distyl AI Distyl is an applied AI technology company partnering with the world’s most ambitious institutions to rearchitect critical operations for the frontier of AI. Our customers include the largest companies in telecom, healthcare, insurance, manufacturing, consumer goods, and global social organizations.We r",
+    "link": "https://www.arbeitnow.co.uk/jobs/companies/distyl/ai-engineer-uk-london-uk-393814",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "python",
+      "aws",
+      "llm",
+      "rag",
+      "prompt engineering",
+      "ai agents"
+    ],
+    "posted_at": "3h ago",
+    "posted_ts": 1798051220000,
+    "budget": "Not specified",
+    "client_country": "London, UK",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-compliance-counsel-anywhere-in-france-157986",
+    "title": "Compliance Counsel",
+    "description": "Health can’t wait. Not for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t.Alan exists to end the wait.Health is a universal right, and we believe this right can only become real when it’s coupled with prevent",
+    "link": "https://www.arbeitnow.fr/jobs/companies/alan/compliance-counsel-anywhere-in-france-157986",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "embedded"
+    ],
+    "posted_at": "3h ago",
+    "posted_ts": 1798051218000,
+    "budget": "Not specified",
+    "client_country": "Anywhere in France",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-student-ai-developer-software-developer-studying-in-nl-amsterdam-36133",
+    "title": "Student AI Developer / Software Developer (studying in NL)",
+    "description": "English version belowBen jij een extreem getalenteerde student? Studeer je AI, Data Science, of iets in die richting?&nbsp;Ben je gek op nieuwe technologieën en vind je het geweldig om na te denken over hoe de toekomst van grote bedrijven eruit zal zien? Ben jij energiek, proactief, sociaal en op zoek naar een belangri",
+    "link": "https://www.arbeitnow.nl/jobs/companies/bit/student-ai-developer-software-developer-studying-in-nl-amsterdam-36133",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "python",
+      "prototyping"
+    ],
+    "posted_at": "3h ago",
+    "posted_ts": 1798050696000,
+    "budget": "Not specified",
+    "client_country": "Amsterdam, Noord-Holland, Nederland",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Amsterdam, Noord-Holland, Nederland",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-forward-deployed-engineer-amsterdam-255167",
+    "title": "Forward Deployed Engineer",
+    "description": "Over jouJij bent een tech nerd met een hart voor AI en innovatie. De nieuwste papers lees je voor de lol, en je wilt weten hoe je ze vandaag nog laat werken voor een klant. Je programmeert steengoed, maar je krijgt minstens zoveel energie van het gesprek met klanten en het team. Je hebt al wat ervaring op zak, vindt je",
+    "link": "https://www.arbeitnow.nl/jobs/companies/bit/forward-deployed-engineer-amsterdam-255167",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "python",
+      "prototyping"
+    ],
+    "posted_at": "3h ago",
+    "posted_ts": 1798050696000,
+    "budget": "Not specified",
+    "client_country": "Amsterdam, Noord-Holland, Netherlands",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Amsterdam, Noord-Holland, Netherlands",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-analytics-engineer-noordwijkerhout-426990",
+    "title": "Analytics Engineer",
+    "description": "Eichholtz is an international luxury interior brand with a growing ambition in data, automation and artificial intelligence. We are looking for a pragmatic and ambitious Analytics Engineer who wants to help take our data and AI capabilities to the next level.You will join a four-person data and IT team and report direc",
+    "link": "https://www.arbeitnow.nl/jobs/companies/eichholtz/analytics-engineer-noordwijkerhout-426990",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "python",
+      "sql",
+      "git"
+    ],
+    "posted_at": "3h ago",
+    "posted_ts": 1798050695000,
+    "budget": "Not specified",
+    "client_country": "Noordwijkerhout, Zuid-Holland, Nederland",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-qa-engineer-hoofddorp-424050",
+    "title": "QA Engineer",
+    "description": "Ben jij een kwaliteitsgerichte professional met een passie voor het leveren van robuuste en betrouwbare oplossingen? Krijg jij energie van werken in een dynamische omgeving waar oog voor detail en continue verbetering centraal staan? Bij Hiltermann Lease zijn wij op zoek naar een QA Engineer om ons cross-functionele Ag",
+    "link": "https://www.arbeitnow.nl/jobs/companies/hiltermann-lease-bv/qa-engineer-hoofddorp-424050",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "c",
+      "playwright",
+      "ci/cd"
+    ],
+    "posted_at": "3h ago",
+    "posted_ts": 1798050695000,
+    "budget": "Not specified",
+    "client_country": "Hoofddorp, Noord-Holland, Nederland",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Hoofddorp, Noord-Holland, Nederland",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-cloud-engineer-hoofddorp-160031",
+    "title": "Cloud Engineer",
+    "description": "Cloud Engineer - Bouw mee aan het IT-landschap van morgen&nbsp;Ben jij een ervaren Cloud Engineer die energie krijgt van het bouwen, automatiseren en continu verbeteren van IT-omgevingen? Wil je werken met Azure, moderne cloudplatformen en slimme automation-oplossingen, terwijl je tegelijkertijd invloed hebt op technis",
+    "link": "https://www.arbeitnow.nl/jobs/companies/hiltermann-lease-bv/cloud-engineer-hoofddorp-160031",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "ci/cd"
+    ],
+    "posted_at": "3h ago",
+    "posted_ts": 1798050695000,
+    "budget": "Not specified",
+    "client_country": "Hoofddorp, Noord-Holland, Nederland",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Hoofddorp, Noord-Holland, Nederland",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-machine-learning-engineer-southampton-83007",
+    "title": "Machine Learning Engineer",
+    "description": "Southampton – Hybrid (3 days a week onsite)Are you looking for a career that’s good for you AND the planet?If you’re an ambitious Machine Learning Engineer who wants to put your strong mathematical skills to work solving one of the biggest challenges of our time, we’d love you to join our team.Producing more renewable ",
+    "link": "https://www.arbeitnow.co.uk/jobs/companies/skaiy/machine-learning-engineer-southampton-83007",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "python",
+      "pytorch"
+    ],
+    "posted_at": "5h ago",
+    "posted_ts": 1798045250000,
+    "budget": "Not specified",
+    "client_country": "Southampton",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Southampton",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-technicien-qualite-produits-et-services-qps-h-f-cdd-12-mois-migne-auxances-429171",
+    "title": "Technicien Qualité Produits et Services (QPS) H/F - CDD 12 mois",
+    "description": "1. Le Groupe OCTÉLe groupe familial OCTÉ est un partenaire européen s'inscrivant dans une démarche durable et proposant des solutions et services sur mesure dédiés au monde de l'ascenseur. Depuis 1962, OCTÉ, c'est l'histoire de femmes et d'hommes qui partagent les mêmes valeurs (détermination, solidarité, efficacité et",
+    "link": "https://www.arbeitnow.fr/jobs/companies/octe/technicien-qualite-produits-et-services-qps-h-f-cdd-12-mois-migne-auxances-429171",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "c"
+    ],
+    "posted_at": "5h ago",
+    "posted_ts": 1798043446000,
+    "budget": "Not specified",
+    "client_country": "Migné-Auxances",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Migné-Auxances",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
     "id": "arbeitnow-account-executive-mid-market-fluent-in-german-position-located-in-berlin-germany-235119",
     "title": "Account Executive (Mid-Market) (Fluent In German) (Position located in Berlin, Germany)",
     "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;KnowBe4 empowers the modern workforce to make smarter security decisions every day. Trusted by more than 70,000 organizations worldwide, KnowBe4 is the pioneer of digital workforce security, securing both AI agents and humans. The KnowBe4 Platform provides attack simu",
@@ -704,6 +939,27 @@
     "link_status": "DIRECT"
   },
   {
+    "id": "rok-1139429",
+    "title": "GCP Cloud Administrator",
+    "description": "Job Description â GCP Cloud AdministratorRole Overview:Responsible for managing, maintaining, troubleshooting and supporting Google Cloud Platform (GCP) infrastructure, ensuring availability, security, performance, and cost optimization.Key Responsibilities:Manage and maintain GCP infrastructure, including Compute En",
+    "link": "https://remoteOK.com/remote-jobs/remote-gcp-cloud-administrator-rackspace-1139429",
+    "source": "RemoteOK",
+    "matched_skills": [
+      "sql",
+      "linux"
+    ],
+    "posted_at": "1d ago",
+    "posted_ts": 1797972021000,
+    "budget": "Not specified",
+    "client_country": "Asia",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
     "id": "arbeitnow-remote-enterprise-account-executive-emea-450703",
     "title": "Enterprise Account Executive (EMEA)",
     "description": "Are you ready to embark on a career that truly affects people around the world? Trulioo invites you to be a catalyst for change in the dynamic realm of digital identity verification. As the global front-runner in our industry, we are redefining how businesses grow, innovate and comply online.Picture yourself at the for",
@@ -720,6 +976,26 @@
     "is_freelance": true,
     "region_locked": false,
     "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "rok-1139423",
+    "title": "Talent Acquisition Specialist (Fixed term contract 12 months) - Based in Germany",
+    "description": "Talent Acquisition Specialist (Fixed term contract 12 months) - Based in GermanySyneos HealthÂ® is a leading fully integrated biopharmaceutical solutions organization built to accelerate customer success. We translate unique clinical, medical affairs and commercial insights into outcomes to address modern market realit",
+    "link": "https://remoteOK.com/remote-jobs/remote-talent-acquisition-specialist-fixed-term-contract-12-months-based-in-germany-syneos-health-1139423",
+    "source": "RemoteOK",
+    "matched_skills": [
+      "outlook"
+    ],
+    "posted_at": "1d ago",
+    "posted_ts": 1797964821000,
+    "budget": "Not specified",
+    "client_country": "Europe",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Europe",
     "link_validated": true,
     "link_status": "DIRECT"
   },
