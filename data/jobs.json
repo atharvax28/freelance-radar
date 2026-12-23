@@ -1,5 +1,284 @@
 [
   {
+    "id": "arbeitnow-remote-associate-counsel-295071",
+    "title": "Associate Counsel",
+    "description": "About UsFieldguide is establishing a new state of trust for global commerce and capital markets through automating and streamlining the work of assurance and audit practitioners specifically within cybersecurity, privacy, and financial audit. Put simply, we build software and AI agents for the people who enable trust b",
+    "link": "https://www.arbeitnow.com/jobs/companies/fieldguide/remote-associate-counsel-295071",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "ai agents"
+    ],
+    "posted_at": "1h ago",
+    "posted_ts": 1798018813000,
+    "budget": "Not specified",
+    "client_country": "Remote",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-analyst-associate-qis-markets-solutions-frankfurt-am-main-81465",
+    "title": "Analyst / Associate QIS Markets Solutions",
+    "description": "Company Description Solactive AG is a FinTech company operating globally and growing at a fast pace, headquartered in Frankfurt. Since 2007, we develop tailor-made and multi-asset class index solutions for ETFs and other index-linked investment products for the leading global investment banks and asset managers as our ",
+    "link": "https://www.arbeitnow.com/jobs/companies/solactive-ag/analyst-associate-qis-markets-solutions-frankfurt-am-main-81465",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "python",
+      "sql"
+    ],
+    "posted_at": "1h ago",
+    "posted_ts": 1798016462000,
+    "budget": "Not specified",
+    "client_country": "Frankfurt am Main",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-graduate-product-designer-2027-london-494746",
+    "title": "Graduate Product Designer 2027 (London)",
+    "description": "Our Global Structure Deliveroo is now part of DoorDash, bringing together teams with even greater reach, scale, and ambition. Depending on your role, you may collaborate with teammates, systems, and leaders across DoorDash and Wolt. Together, we're unlocking new possibilities as one global team.About the Role There's a",
+    "link": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/graduate-product-designer-2027-london-494746",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "figma"
+    ],
+    "posted_at": "2h ago",
+    "posted_ts": 1798015529000,
+    "budget": "Not specified",
+    "client_country": "London, England, United Kingdom",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-software-engineer-ii-code-context-london-215893",
+    "title": "Software Engineer II - Code Context",
+    "description": "Our Global Structure Deliveroo is now part of DoorDash, bringing together teams with even greater reach, scale, and ambition. Depending on your role, you may collaborate with teammates, systems, and leaders across DoorDash and Wolt. Together, we're unlocking new possibilities as one global team.Software Engineer Locati",
+    "link": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/software-engineer-ii-code-context-london-215893",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "ai agents"
+    ],
+    "posted_at": "2h ago",
+    "posted_ts": 1798015529000,
+    "budget": "Not specified",
+    "client_country": "London, England, United Kingdom",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-remote-machine-learning-engineer-part-time-french-english-france-154718",
+    "title": "Machine Learning Engineer (Part-Time | French & English)",
+    "description": "Intetics Inc., a global technology company providing custom software application development, distributed professional teams, software product quality assessment, and “all-things-digital” solutions, is seeking an experienced Machine Learning Engineer / AI Architect to join our network of specialists for flexible, proje",
+    "link": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-machine-learning-engineer-part-time-french-english-france-154718",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "python",
+      "pytorch",
+      "scikit-learn",
+      "rag",
+      "mlops"
+    ],
+    "posted_at": "2h ago",
+    "posted_ts": 1798014020000,
+    "budget": "Not specified",
+    "client_country": "France",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-remote-data-scientist-part-time-french-english-france-496534",
+    "title": "Data Scientist (Part-Time | French & English)",
+    "description": "Intetics Inc., a global technology company providing custom software application development, distributed professional teams, software product quality assessment, and “all-things-digital” solutions, is seeking an experienced Data Scientist to join our network of specialists for flexible, project-based cooperation.About",
+    "link": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-data-scientist-part-time-french-english-france-496534",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "python",
+      "sql",
+      "pytorch",
+      "nlp",
+      "feature engineering"
+    ],
+    "posted_at": "2h ago",
+    "posted_ts": 1798014020000,
+    "budget": "Not specified",
+    "client_country": "France",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-remote-data-engineer-part-time-french-english-france-318872",
+    "title": "Data Engineer (Part-Time | French & English)",
+    "description": "Intetics Inc., a global technology company providing custom software application development, distributed professional teams, software product quality assessment, and “all-things-digital” solutions, is seeking an experienced Data Engineer to join our network of specialists for flexible, project-based cooperation.About ",
+    "link": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-data-engineer-part-time-french-english-france-318872",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "python",
+      "sql",
+      "etl"
+    ],
+    "posted_at": "2h ago",
+    "posted_ts": 1798014020000,
+    "budget": "Not specified",
+    "client_country": "France",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-backend-engineer-hamburg-328030",
+    "title": "Backend Engineer (m/f/d)",
+    "description": "&lt;p&gt;Lyft started with a single ride in San Francisco in 2012. Today, we’re a global mobility platform shaping the future of transportation. We connect millions of riders and drivers across North America and Europe, from everyday rides to premium chauffeur service and autonomous vehicles. Our purpose is to serve an",
+    "link": "https://www.arbeitnow.com/jobs/companies/lyft/backend-engineer-hamburg-328030",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "microservices",
+      "docker",
+      "git",
+      "aws",
+      "ai agents"
+    ],
+    "posted_at": "4h ago",
+    "posted_ts": 1798008916000,
+    "budget": "Not specified",
+    "client_country": "Hamburg",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-data-scientist-london-145541",
+    "title": "Data Scientist",
+    "description": "Sensor Tower’s digital intelligence platform provides unparalleled insight into market trends, advertising, competitor’s strategies, and consumer/user audience across mobile, web, and gaming. Sensor Tower’s insights are trusted by more than 2,500 enterprises worldwide across tech, retail/commerce, entertainment/media, ",
+    "link": "https://www.arbeitnow.co.uk/jobs/companies/sensor-tower/data-scientist-london-145541",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "python"
+    ],
+    "posted_at": "4h ago",
+    "posted_ts": 1798008014000,
+    "budget": "Not specified",
+    "client_country": "London, UK",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-cloud-and-platform-engineer-zurich-360577",
+    "title": "Cloud and Platform Engineer",
+    "description": "For a renowned Swiss bank in Zurich, we are looking for an experienced cloud and platform engineer. You will provision and run platform services as code, depending on the team, with a focus on Entra ID automation, a data platform on Azure or a Kafka platform on Kubernetes.Your tasksProvision platform services with infr",
+    "link": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/cloud-and-platform-engineer-zurich-360577",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "python",
+      "docker",
+      "git",
+      "ci/cd"
+    ],
+    "posted_at": "4h ago",
+    "posted_ts": 1798007494000,
+    "budget": "Not specified",
+    "client_country": "Zurich, Zürich, Switzerland",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Zurich, Zürich, Switzerland",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-remote-cinder-expert-network-218613",
+    "title": "Cinder Expert Network",
+    "description": "Cinder is the mission-critical infrastructure that keeps the world's most important digital platforms true to what they stand for. The internet has always been abused by bad actors, and AI is making it exponentially worse, driving fraud, abuse, and manipulation at a scale and speed no human team can fight alone. Cinder",
+    "link": "https://www.arbeitnow.com/jobs/companies/cinder/remote-cinder-expert-network-218613",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "ai agents"
+    ],
+    "posted_at": "7h ago",
+    "posted_ts": 1797997216000,
+    "budget": "Not specified",
+    "client_country": "Remote",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-it-system-engineer-international-waalwijk-489656",
+    "title": "IT System Engineer International",
+    "description": "Van Mossel Automotive Group groeit, en IT verbindt alles. Onze vestigingen zitten in Nederland, België, Luxemburg, Duitsland, het Verenigd Koninkrijk en Denemarken. Met onze buy-and-build-strategie komen er steeds nieuwe bedrijven bij. Vanuit Van Mossel International geven we ruim 11.000 collega's één gedeelde IT-basis",
+    "link": "https://www.arbeitnow.nl/jobs/companies/van-mossel-automotive-group-netherlands-bv/it-system-engineer-international-waalwijk-489656",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "sharepoint"
+    ],
+    "posted_at": "7h ago",
+    "posted_ts": 1797996711000,
+    "budget": "Not specified",
+    "client_country": "Waalwijk, Noord-Brabant, Nederland",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-finance-ai-automation-analyst-amsterdam-274254",
+    "title": "Finance AI & Automation Analyst",
+    "description": "About usExperiencegift is home to Hotelgift, Flightgift, Traingift, Activitygift and Travelgift. Our gift cards can be redeemed for hotels, flights, train journeys and activities worldwide, and are sold in over 50 countries. Because we believe in experiences over things.In 2026 our founders also launched Away.ai, an AI",
+    "link": "https://www.arbeitnow.nl/jobs/companies/experiencegift/finance-ai-automation-analyst-amsterdam-274254",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "python",
+      "sql"
+    ],
+    "posted_at": "7h ago",
+    "posted_ts": 1797996710000,
+    "budget": "Not specified",
+    "client_country": "Amsterdam, Noord-Holland, Netherlands",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
     "id": "arbeitnow-enterprise-account-executive-banking-dach-341023",
     "title": "Enterprise Account Executive – Banking (DACH)",
     "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;Curious Minds. Bold Ideas. Extraordinary Impact&lt;/strong&gt;.&lt;br&gt;&lt;br&gt;We&#39;re transforming financial services through bold innovation and relentless execution. You bring the ideas and drive. We&#39;ll build what&#39;s next — together.&lt;/",
@@ -17338,6 +17617,49 @@
     "link_status": "DIRECT"
   },
   {
+    "id": "wwr-ritual-validator-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+    "title": "Ritual: Validator Engineer",
+    "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0171/7560/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt; &lt;p&gt; &lt;strong&gt;Headquarters:&lt;/strong&gt; Remote &lt;/p&gt; &lt;div class=\"content-intro\"&gt;&lt;h3&gt;About Ritual&amp;nbsp;&lt;/h3&gt; &lt;p&gt;Ritual",
+    "link": "https://weworkremotely.com/remote-jobs/ritual-validator-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+    "source": "WeWorkRemotely",
+    "matched_skills": [
+      "linux",
+      "ci/cd"
+    ],
+    "posted_at": "28d ago",
+    "posted_ts": 1795586492000,
+    "budget": "Not specified",
+    "client_country": "Remote",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "wwr-beyondtrust-software-development-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+    "title": "BeyondTrust: Software Development Engineer",
+    "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0171/6891/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt; &lt;p&gt; &lt;strong&gt;Headquarters:&lt;/strong&gt; Remote United Kingdom &lt;/p&gt; &lt;p&gt;BeyondTrust is a place where you can bring your purpose to life thro",
+    "link": "https://weworkremotely.com/remote-jobs/beyondtrust-software-development-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+    "source": "WeWorkRemotely",
+    "matched_skills": [
+      "typescript",
+      "git",
+      "aws"
+    ],
+    "posted_at": "28d ago",
+    "posted_ts": 1795586476000,
+    "budget": "Not specified",
+    "client_country": "Remote",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
     "id": "arbeitnow-product-designer-contract-paris-209160",
     "title": "Product Designer (Contract)",
     "description": "Who we areLemrock builds the infrastructure of agentic commerce.Tomorrow, consumers won't just buy on e-commerce websites. They will discover, compare and purchase directly inside conversational AI interfaces like ChatGPT, Perplexity, and a growing long tail of specialized AI assistants.For brands, this is a major shif",
@@ -17712,6 +18034,28 @@
     "is_freelance": true,
     "region_locked": true,
     "region_note": "Netherlands (hybrid)",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "wwr-ritual-tee-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+    "title": "Ritual: TEE Specialist",
+    "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0171/7560/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt; &lt;p&gt; &lt;strong&gt;Headquarters:&lt;/strong&gt; Remote &lt;/p&gt; &lt;div class=\"content-intro\"&gt;&lt;h3&gt;About Ritual&amp;nbsp;&lt;/h3&gt; &lt;p&gt;Ritual",
+    "link": "https://weworkremotely.com/remote-jobs/ritual-tee-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+    "source": "WeWorkRemotely",
+    "matched_skills": [
+      "c",
+      "c++",
+      "linux"
+    ],
+    "posted_at": "28d ago",
+    "posted_ts": 1795545138000,
+    "budget": "Not specified",
+    "client_country": "Remote",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
     "link_validated": true,
     "link_status": "DIRECT"
   },
