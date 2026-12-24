@@ -1,5 +1,110 @@
 [
   {
+    "id": "arbeitnow-strategic-account-executive-404833",
+    "title": "Strategic Account Executive",
+    "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;Who we are&amp;nbsp;&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to&lt;a class=&quot;c-link&quot; href=&quot;https://customers.twilio.com/&quo",
+    "link": "https://www.arbeitnow.co.uk/jobs/companies/twilio/strategic-account-executive-404833",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "c"
+    ],
+    "posted_at": "2h ago",
+    "posted_ts": 1798138522000,
+    "budget": "Not specified",
+    "client_country": "On-site",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "On-site",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-remote-data-engineer-paris-60367",
+    "title": "Data Engineer",
+    "description": "We currently have a vacancy for a Data Engineer fluent in English, to offer his/her services as an expert remotely (within EU). In the context of the first assignment, the successful candidate will be integrated in the Development team of the company that will closely cooperate with a major client’s IT team. Your tasks",
+    "link": "https://www.arbeitnow.fr/jobs/companies/european-dynamics/remote-data-engineer-paris-60367",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "python",
+      "sql",
+      "etl"
+    ],
+    "posted_at": "4h ago",
+    "posted_ts": 1798132804000,
+    "budget": "Not specified",
+    "client_country": "Paris, France",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Paris, France",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-remote-platform-devops-sre-engineer-paris-322007",
+    "title": "Platform / DevOps / SRE Engineer",
+    "description": "We currently have a vacancy for a Platform / DevOps / SRE Engineer fluent in English, to offer his/her services as an expert remotely (within EU). In the context of the first assignment, the successful candidate will be integrated in the Development team of the company that will closely cooperate with a major client’s ",
+    "link": "https://www.arbeitnow.fr/jobs/companies/european-dynamics/remote-platform-devops-sre-engineer-paris-322007",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "git",
+      "ci/cd"
+    ],
+    "posted_at": "4h ago",
+    "posted_ts": 1798132804000,
+    "budget": "Not specified",
+    "client_country": "Paris, France",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Paris, France",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-performance-creative-strategist-london-468423",
+    "title": "Performance Creative Strategist",
+    "description": "The companySmall businesses move fast. Opportunities often don’t wait, and cash flow pressures can appear overnight. To keep going, and growing, SMEs need finance that’s as flexible and responsive as they are.That's why we built iwoca. Our smart technology, data science and five-star customer service ensures business o",
+    "link": "https://www.arbeitnow.co.uk/jobs/companies/iwoca/performance-creative-strategist-london-468423",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "algorithms"
+    ],
+    "posted_at": "6h ago",
+    "posted_ts": 1798126818000,
+    "budget": "Not specified",
+    "client_country": "London",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "London",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-founding-design-engineer-codespeak-london-363515",
+    "title": "Founding Design Engineer | CodeSpeak",
+    "description": "Role: Founding Design Engineer (Senior / Staff)Company: CodeSpeakLocation: London, on-site. Ideally you already live in London. Candidates based elsewhere are welcome to apply, and remote is possible for a very strong candidate, but UK-based candidates come first. Candidates with a Global Talent visa, granted or in pro",
+    "link": "https://www.arbeitnow.co.uk/jobs/companies/hirehire/founding-design-engineer-codespeak-london-363515",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "typescript",
+      "react",
+      "hugging face"
+    ],
+    "posted_at": "6h ago",
+    "posted_ts": 1798126816000,
+    "budget": "Not specified",
+    "client_country": "London",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
     "id": "arbeitnow-account-executive-accounting-france-paris-66873",
     "title": "Account Executive Accounting - France 🇫🇷",
     "description": "[OUR MISSION AND CUSTOMERS] We are creating the freedom for SMEs to succeed by delivering Europe's leading finance workspace with banking at its core, augmented by financial tools. We are proud to be rated 4.8 on Trustpilot, based on 60,000 reviews. Our culture puts customer satisfaction at the core of what we do (more",
@@ -751,6 +856,26 @@
     "link_status": "DIRECT"
   },
   {
+    "id": "rok-1139481",
+    "title": "Associate Systems Admin",
+    "description": "What success looks like in this role: Systems Administration Familiarity: Gain familiarity with systems administration concepts, practices, and methodologies.Standard Duties: Perform standard systems administration duties with guidance, including:Performing daily administrative tasks such as device configuration and tr",
+    "link": "https://remoteOK.com/remote-jobs/remote-associate-systems-admin-unisys-1139481",
+    "source": "RemoteOK",
+    "matched_skills": [
+      "sharepoint"
+    ],
+    "posted_at": "1d ago",
+    "posted_ts": 1798057221000,
+    "budget": "Not specified",
+    "client_country": "US Only",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "US Only",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
     "id": "arbeitnow-stage-plaidoyer-et-media-paris-64443",
     "title": "STAGE - Plaidoyer et Média",
     "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;div class=&quot;content-intro&quot;&gt; &lt;p&gt;&lt;strong&gt;&lt;u&gt;ABOUT THE ONE CAMPAIGN&lt;/u&gt;&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;ONE is a global, nonpartisan organization fighting for a more just world by demanding the investments needed to create economic opport",
@@ -941,6 +1066,26 @@
     "is_freelance": true,
     "region_locked": true,
     "region_note": "Hoofddorp, Noord-Holland, Nederland",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "rok-1139472",
+    "title": "Market Unit Leader - Insurance",
+    "description": "Company DescriptionAbout Capgemini Intelligent Business Operations (IBO)Transforming Business Operations. Powered by AI. Driven by Innovation.Capgemini's Intelligent Business Operations (IBO) is a newly established Global Business Line that brings together the complementary strengths of Capgemini Business Services and ",
+    "link": "https://remoteOK.com/remote-jobs/remote-market-unit-leader-insurance-wns-global-services-1139472",
+    "source": "RemoteOK",
+    "matched_skills": [
+      "c"
+    ],
+    "posted_at": "1d ago",
+    "posted_ts": 1798046423000,
+    "budget": "Not specified",
+    "client_country": "UK Only",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
     "link_validated": true,
     "link_status": "DIRECT"
   },
