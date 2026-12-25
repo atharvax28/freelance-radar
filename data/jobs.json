@@ -1,5 +1,233 @@
 [
   {
+    "id": "arbeitnow-sales-engineer-fr-paris-462145",
+    "title": "Sales Engineer, FR",
+    "description": "As a Coalesce Sales Engineer based in Paris and fluent in French, you will develop the French market alongside our France Account Executive. You are the bridge between our technology and our customers: you lead the technical conversation with prospects from discovery through to POC, and you guide them to successful pro",
+    "link": "https://www.arbeitnow.fr/jobs/companies/coalesce/sales-engineer-fr-paris-462145",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "sql",
+      "etl",
+      "git",
+      "ai agents"
+    ],
+    "posted_at": "1h ago",
+    "posted_ts": 1798159217000,
+    "budget": "Not specified",
+    "client_country": "Paris, France",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Paris, France",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-sap-ariba-expert-ai-procurement-integration-all-genders-munich-339774",
+    "title": "SAP Ariba Expert – AI Procurement Integration (all genders)",
+    "description": "About LioAt Lio, we're building the world's first multi-agent AI platform for enterprise procurement. Backed by Y Combinator (S23) and a16z, we're transforming how global enterprises manage their procurement processes through intelligent AI agents.We're looking for an experienced SAP Ariba Expert to own and shape how o",
+    "link": "https://www.arbeitnow.com/jobs/companies/lio/sap-ariba-expert-ai-procurement-integration-all-genders-munich-339774",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "python",
+      "ai agents"
+    ],
+    "posted_at": "1h ago",
+    "posted_ts": 1798159215000,
+    "budget": "Not specified",
+    "client_country": "Munich Office",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-growth-strategist-munich-182844",
+    "title": "Growth Strategist",
+    "description": "About LioSome of the most sophisticated things humanity has ever built — aircraft, automobiles, semiconductor fabrication plants — depend on people making thousands of interconnected procurement decisions every day. Yet much of this work is still done through emails, spreadsheets, and software built decades ago.At Lio,",
+    "link": "https://www.arbeitnow.com/jobs/companies/lio/growth-strategist-munich-182844",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "ai agents"
+    ],
+    "posted_at": "1h ago",
+    "posted_ts": 1798159215000,
+    "budget": "Not specified",
+    "client_country": "Munich Office",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Munich Office",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-stage-technicienne-mise-en-service-robotique-f-h-ajaccio-187421",
+    "title": "Stage - Technicien(ne) mise en service robotique (F/H)",
+    "description": "Chez Exotec, nous concevons des solutions robotiques d'automatisation d'entrepôts complètes, fiables et faciles à déployer. En tant que concepteur, fabricant et intégrateur de nos propres solutions, nous accompagnons certaines des plus grandes marques mondiales dans leur transition vers l'automatisation.Nos technologie",
+    "link": "https://www.arbeitnow.fr/jobs/companies/exotec/stage-technicienne-mise-en-service-robotique-f-h-ajaccio-187421",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "c"
+    ],
+    "posted_at": "2h ago",
+    "posted_ts": 1798154414000,
+    "budget": "Not specified",
+    "client_country": "Ajaccio, France",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Ajaccio, France",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-enterprise-account-executive-italian-speaking-london-43746",
+    "title": "Enterprise Account Executive, Italian Speaking",
+    "description": "Why RogoOur mission is to transform global finance by empowering professionals at the world's top investment banks, private equity funds, and investment firms with AI that delivers unparalleled speed, accuracy, and insight. We're not just improving financial workflows; we're redefining them.This is a unique opportunity",
+    "link": "https://www.arbeitnow.co.uk/jobs/companies/rogo/enterprise-account-executive-italian-speaking-london-43746",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "c"
+    ],
+    "posted_at": "4h ago",
+    "posted_ts": 1798148409000,
+    "budget": "Not specified",
+    "client_country": "London",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-enterprise-account-executive-spanish-speaking-london-16032",
+    "title": "Enterprise Account Executive, Spanish Speaking",
+    "description": "Why RogoOur mission is to transform global finance by empowering professionals at the world's top investment banks, private equity funds, and investment firms with AI that delivers unparalleled speed, accuracy, and insight. We're not just improving financial workflows; we're redefining them.This is a unique opportunity",
+    "link": "https://www.arbeitnow.co.uk/jobs/companies/rogo/enterprise-account-executive-spanish-speaking-london-16032",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "c"
+    ],
+    "posted_at": "4h ago",
+    "posted_ts": 1798148409000,
+    "budget": "Not specified",
+    "client_country": "London",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-strategic-account-executive-french-speaking-paris-268667",
+    "title": "Strategic Account Executive, French Speaking",
+    "description": "Why RogoOur mission is to transform global finance by empowering professionals at the world's top investment banks, private equity funds, and investment firms with AI that delivers unparalleled speed, accuracy, and insight. We're not just improving financial workflows; we're redefining them.This is a unique opportunity",
+    "link": "https://www.arbeitnow.fr/jobs/companies/rogo/strategic-account-executive-french-speaking-paris-268667",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "c"
+    ],
+    "posted_at": "4h ago",
+    "posted_ts": 1798148409000,
+    "budget": "Not specified",
+    "client_country": "Paris",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-stage-social-work-social-studies-hbo-ggz-deurne-299478",
+    "title": "Stage Social Work / Social Studies HBO GGZ",
+    "description": "Boekel-Deurne-Asten-Someren Uren in overleg €527 per maand Stageplaatsen Op locatieMentaal gezond zijn is voor iedereen belangrijk. Voor GGZ Oost Brabant is het de kern van ons werk. Wij ondersteunen mensen met complexe psychische kwetsbaarheid. Hierin werken wij herstelgericht. Wij behandelen mensen met ernstige psych",
+    "link": "https://www.arbeitnow.nl/jobs/companies/ggz-oost-brabant/stage-social-work-social-studies-hbo-ggz-deurne-299478",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "c"
+    ],
+    "posted_at": "4h ago",
+    "posted_ts": 1798147903000,
+    "budget": "Not specified",
+    "client_country": "Deurne, Noord-Brabant, Nederland",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Deurne, Noord-Brabant, Nederland",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-system-engineer-leipzig-444121",
+    "title": "System Engineer (f/m/d)",
+    "description": "Who We AreSpread Group is a renowned global provider of customized apparel and lifestyle products, distinguished by our commitment to made-to-order technology. Our core business model revolves around producing precisely what our customers desire, precisely when they desire it. As pioneers in this space, we combine sust",
+    "link": "https://www.arbeitnow.com/jobs/companies/spread-group/system-engineer-leipzig-444121",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "docker",
+      "linux",
+      "git"
+    ],
+    "posted_at": "4h ago",
+    "posted_ts": 1798147898000,
+    "budget": "Not specified",
+    "client_country": "Leipzig, Sachsen, Germany",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-fullstack-engineer-with-frontend-focus-leipzig-485390",
+    "title": "Fullstack Engineer with Frontend Focus (f/m/d)",
+    "description": "Who We AreSpread Group is a renowned global provider of customized apparel and lifestyle products, distinguished by our commitment to made-to-order technology. Our core business model revolves around producing precisely what our customers desire, precisely when they desire it. As pioneers in this space, we combine sust",
+    "link": "https://www.arbeitnow.com/jobs/companies/spread-group/fullstack-engineer-with-frontend-focus-leipzig-485390",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "typescript",
+      "react"
+    ],
+    "posted_at": "4h ago",
+    "posted_ts": 1798147898000,
+    "budget": "Not specified",
+    "client_country": "Leipzig, Sachsen, Germany",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "jobicy-171269",
+    "title": "C++/Rust Graphics and Windowing System Software Engineer - Mir",
+    "description": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leadi",
+    "link": "https://jobicy.com/jobs/171269-c-rust-graphics-and-windowing-system-software-engineer-mir-2",
+    "source": "Jobicy",
+    "matched_skills": [
+      "c",
+      "c++"
+    ],
+    "posted_at": "6h ago",
+    "posted_ts": 1798139526000,
+    "budget": "Not specified",
+    "client_country": "APAC,  EMEA",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
     "id": "arbeitnow-strategic-account-executive-404833",
     "title": "Strategic Account Executive",
     "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;Who we are&amp;nbsp;&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to&lt;a class=&quot;c-link&quot; href=&quot;https://customers.twilio.com/&quo",
