@@ -1,5 +1,108 @@
 [
   {
+    "id": "arbeitnow-2027-masters-graduates-consulting-associate-european-competition-practice-london-85648",
+    "title": "[2027 Master's graduates] Consulting Associate (European Competition practice)",
+    "description": "&lt;p&gt;&lt;strong&gt;About Charles River Associates&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;http://www.crai.com/&quot;&gt;Charles River Associates&lt;/a&gt;&lt;/strong&gt; is a leading global consulting firm that offers economic, financial, and strategic expertise to major law firms, corporat",
+    "link": "https://www.arbeitnow.co.uk/jobs/companies/charlesriverassociates/2027-masters-graduates-consulting-associate-european-competition-practice-london-85648",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "python"
+    ],
+    "posted_at": "1h ago",
+    "posted_ts": 1798354514000,
+    "budget": "Not specified",
+    "client_country": "London",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-2027-bachelors-graduates-analyst-european-competition-practice-london-325826",
+    "title": "[2027 Bachelor's graduates] Analyst (European Competition practice)",
+    "description": "&lt;p&gt;&lt;strong&gt;About Charles River Associates&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;http://www.crai.com/&quot;&gt;Charles River Associates&lt;/a&gt;&lt;/strong&gt; is a leading global consulting firm that offers economic, financial, and strategic expertise to major law firms, corporat",
+    "link": "https://www.arbeitnow.co.uk/jobs/companies/charlesriverassociates/2027-bachelors-graduates-analyst-european-competition-practice-london-325826",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "python"
+    ],
+    "posted_at": "1h ago",
+    "posted_ts": 1798354514000,
+    "budget": "Not specified",
+    "client_country": "London",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-activation-specialist-london-224111",
+    "title": "Activation Specialist (London)",
+    "description": "About UsAt LangChain, our mission is to enable every company to own its intelligence. We believe agents will transform how companies operate, and we're building the foundation to make that future possible. Our open-source harnesses and LangSmith platform give developers and enterprises the infrastructure to run, improv",
+    "link": "https://www.arbeitnow.co.uk/jobs/companies/langchain/activation-specialist-london-224111",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "sql",
+      "llm"
+    ],
+    "posted_at": "4h ago",
+    "posted_ts": 1798342813000,
+    "budget": "Not specified",
+    "client_country": "London",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "London",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-werkstudent-strategie-ausschreibungen-projektorganisation-zulpich-448939",
+    "title": "Werkstudent: Strategie, Ausschreibungen & Projektorganisation (m/w/d)",
+    "description": "Als Werkstudent unterstützt du die Geschäftsführung von VitaForst bei der Recherche, Vorbereitung und Organisation von Projekten, Ausschreibungen und strategischen Entwicklungen. Ziel der Tätigkeit ist es, diese organisatorisch zu entlasten und gleichzeitig Einblicke in die praktische Projektentwicklung in den Bereiche",
+    "link": "https://www.arbeitnow.com/jobs/companies/vitaforst-international-management-of-forest-landscape-ek/werkstudent-strategie-ausschreibungen-projektorganisation-zulpich-448939",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "outlook"
+    ],
+    "posted_at": "4h ago",
+    "posted_ts": 1798342303000,
+    "budget": "Not specified",
+    "client_country": "Zülpich, Nordrhein-Westfalen, Deutschland",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Zülpich, Nordrhein-Westfalen, Deutschland",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-market-data-analyst-dry-bulk-united-kingdom-203562",
+    "title": "Market Data Analyst - Dry Bulk",
+    "description": "At Kpler, we are dedicated to helping our clients navigate complex markets with ease. By simplifying global trade information and providing valuable insights, we empower organisations to make informed decisions in commodities, energy, and maritime sectors. Since our founding in 2014, we have focused on delivering top-t",
+    "link": "https://www.arbeitnow.co.uk/jobs/companies/kpler/market-data-analyst-dry-bulk-united-kingdom-203562",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "python",
+      "sql",
+      "postgresql"
+    ],
+    "posted_at": "4h ago",
+    "posted_ts": 1798342054000,
+    "budget": "Not specified",
+    "client_country": "United Kingdom",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
     "id": "arbeitnow-remote-cloud-platform-engineer-betrieb-bonn-395908",
     "title": "Cloud Platform Engineer - Betrieb (m/w/d)",
     "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktuell suchen wir für einen unserer Kunden eine:n Cloud Platfor",
@@ -56,6 +159,26 @@
     "is_freelance": true,
     "region_locked": true,
     "region_note": "London, UK",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "jobicy-172022",
+    "title": "Freelance - Data Annotation Specialist All Languages (100% Remote within Europe)",
+    "description": "How You'll Contribute As a Freelance Spanish Data Annotation Specialist at Docplanner, your main focus will be preparing and curating linguistically and medically oriented datasets in Spanish to power our machine learning and natural language processing (NLP) initiatives. You will work independently while maintaining c",
+    "link": "https://jobicy.com/jobs/172022-freelance-data-annotation-specialist-all-languages-100-remote-within-europe",
+    "source": "Jobicy",
+    "matched_skills": [
+      "nlp"
+    ],
+    "posted_at": "7h ago",
+    "posted_ts": 1798331865000,
+    "budget": "Not specified",
+    "client_country": "Europe",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Europe",
     "link_validated": true,
     "link_status": "DIRECT"
   },
