@@ -1,5 +1,88 @@
 [
   {
+    "id": "arbeitnow-strategic-account-executive-213102",
+    "title": "Strategic Account Executive (m/f/d)",
+    "description": "&lt;p&gt;Axonius is a cybersecurity company that gives organizations a complete, continuously updated view of all their assets and helps them find and close security gaps. We work with large enterprises around the world, and DACH is a key focus area of our expansion in EMEA. As a Strategic Account Executive in the regi",
+    "link": "https://www.arbeitnow.com/jobs/companies/axonius/strategic-account-executive-213102",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "c"
+    ],
+    "posted_at": "5h ago",
+    "posted_ts": 1798440941000,
+    "budget": "Not specified",
+    "client_country": "On-site",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-graduate-partnership-executive-london-309114",
+    "title": "Graduate Partnership Executive",
+    "description": "&lt;p&gt;&amp;nbsp;&lt;/p&gt; &lt;p&gt;&lt;strong&gt;About us&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;Fospha is the measurement system enterprise retail and ecommerce brands run their business on. We give marketing teams one clear, daily view of what&#39;s actually working — across every channel and everywhere they sell, fro",
+    "link": "https://www.arbeitnow.co.uk/jobs/companies/blenheimchalcot/graduate-partnership-executive-london-309114",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "notion"
+    ],
+    "posted_at": "8h ago",
+    "posted_ts": 1798430124000,
+    "budget": "Not specified",
+    "client_country": "London",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "London",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-founding-sales-london-410808",
+    "title": "Founding Sales",
+    "description": "About usPeople assume the supply chain is an automated, algorithmic system. In reality, hundred of thousands of operators acting as the glue between organisations and systems, doing work the world depends on, with tools that have barely changed in decades and spending hours a day on email. Nexcade is building the agent",
+    "link": "https://www.arbeitnow.co.uk/jobs/companies/nexcade/founding-sales-london-410808",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "n8n"
+    ],
+    "posted_at": "8h ago",
+    "posted_ts": 1798429217000,
+    "budget": "Not specified",
+    "client_country": "London",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "London",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-working-student-operations-cologne-244761",
+    "title": "Working Student - Operations (m/f/d)",
+    "description": "We are a leading global digital publisher of individualized content and games. Through quizzes, articles, and Instant Games, we have reached more than 500 million people worldwide and built a community of over 120 million Facebook fans, with content available in more than 40 languages. Behind this success is a creative",
+    "link": "https://www.arbeitnow.com/jobs/companies/socialsweethearts/working-student-operations-cologne-244761",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "llm",
+      "prompt engineering",
+      "a/b testing",
+      "slack"
+    ],
+    "posted_at": "8h ago",
+    "posted_ts": 1798428002000,
+    "budget": "Not specified",
+    "client_country": "Cologne, Germany",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
     "id": "arbeitnow-forward-deployed-engineer-finance-utrecht-234362",
     "title": "Forward Deployed Engineer | Finance",
     "description": "Jij zorgt dat AI niet bij een financiële pilot blijft, maar helpt in het echte werk.Een slimme AI-demo maakt indruk. Maar pas als analisten en medewerkers er elke dag mee werken, wordt technologie waardevol. Zeker in finance, waar betrouwbaarheid, controleerbaarheid en regelgeving nooit bijzaak zijn.Als Senior Forward ",
@@ -17936,6 +18019,26 @@
     "is_freelance": true,
     "region_locked": true,
     "region_note": "Netherlands",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "wwr-coinbase-inbound-specialist-ii-premium-wealth?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+    "title": "Coinbase: Inbound Specialist II, Premium &amp; Wealth",
+    "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0161/9004/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt; &lt;p&gt; &lt;strong&gt;Headquarters:&lt;/strong&gt; Remote - Singapore &lt;/p&gt; &lt;div class=\"content-intro\"&gt;&lt;p&gt;Ready to do the most impactful work of",
+    "link": "https://weworkremotely.com/remote-jobs/coinbase-inbound-specialist-ii-premium-wealth?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+    "source": "WeWorkRemotely",
+    "matched_skills": [
+      "ai agents"
+    ],
+    "posted_at": "28d ago",
+    "posted_ts": 1796018492000,
+    "budget": "Not specified",
+    "client_country": "Remote",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
     "link_validated": true,
     "link_status": "DIRECT"
   },
