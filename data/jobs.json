@@ -1,5 +1,215 @@
 [
   {
+    "id": "arbeitnow-customer-engineering-partner-switzerland-487173",
+    "title": "Customer Engineering Partner- Switzerland",
+    "description": "&lt;h3&gt;&lt;strong&gt;About CoLab&lt;/strong&gt;&lt;/h3&gt; &lt;p&gt;At CoLab, we help mechanical engineering teams bring life-changing products to market years sooner.&lt;/p&gt; &lt;p&gt;We build AI for engineers designing cars, medical devices, and jet engines. Products this complex aren&#39;t sketched and sent to ",
+    "link": "https://www.arbeitnow.ch/jobs/companies/colabsoftware/customer-engineering-partner-switzerland-487173",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "c",
+      "llm"
+    ],
+    "posted_at": "1h ago",
+    "posted_ts": 1798570533000,
+    "budget": "Not specified",
+    "client_country": "On-site",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "On-site",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-internship-founders-associate-berlin-310821",
+    "title": "Internship – Founders' Associate (m/f/d)",
+    "description": "We're a next-gen payment service provider building the next generation of financial infrastructure for businesses, using regulated stablecoins to enable faster, safer and efficient global payments. Our team combines experience from PIMCO, Citi, and HSBC, with backgrounds in trading, finance, and technology. We're backe",
+    "link": "https://www.arbeitnow.com/jobs/companies/atrya/internship-founders-associate-berlin-310821",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "figma",
+      "canva"
+    ],
+    "posted_at": "1h ago",
+    "posted_ts": 1798570040000,
+    "budget": "Not specified",
+    "client_country": "Berlin",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-database-sysops-engineer-bristol-163743",
+    "title": "Database SysOps Engineer",
+    "description": "About the jobHelp us shape the future!There’s never been a more exciting time to join HL. We’re looking for a Database SysOps Engineer to support our bold ambition to become the UK’s premier investment and savings platform, all in service of our purpose to help Britain build wealth with confidence.We’re transforming ho",
+    "link": "https://www.arbeitnow.co.uk/jobs/companies/hargreaves-lansdown/database-sysops-engineer-bristol-163743",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "python",
+      "sql",
+      "sql server",
+      "linux",
+      "aws"
+    ],
+    "posted_at": "1h ago",
+    "posted_ts": 1798569617000,
+    "budget": "Not specified",
+    "client_country": "Bristol",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Bristol",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-cyber-security-specialist-amsterdam-456774",
+    "title": "Cyber Security Specialist",
+    "description": "Who We AreYou've ordered dinner through Just Eat Takeaway. You've bought and sold on OLX. You've paid with PayU. Chances are, you've already used a Prosus company today.We are Prosus, a global technology company powering some of the world's leading lifestyle ecommerce businesses. Every day, billions of people across In",
+    "link": "https://www.arbeitnow.nl/jobs/companies/prosus/cyber-security-specialist-amsterdam-456774",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "ci/cd",
+      "ai agents"
+    ],
+    "posted_at": "1h ago",
+    "posted_ts": 1798569617000,
+    "budget": "Not specified",
+    "client_country": "Amsterdam",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-data-management-analyst-bristol-292700",
+    "title": "Data Management Analyst",
+    "description": "About the jobHelp us shape the future!There’s never been a more exciting time to join HL. We’re looking for a Data Management Analyst to support our bold ambition to become the UK’s premier investment and savings platform, all in service of our purpose to help Britain build wealth with confidence.We’re transforming how",
+    "link": "https://www.arbeitnow.co.uk/jobs/companies/hargreaves-lansdown/data-management-analyst-bristol-292700",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "sql"
+    ],
+    "posted_at": "1h ago",
+    "posted_ts": 1798569617000,
+    "budget": "Not specified",
+    "client_country": "Bristol",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Bristol",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-werkstudent-pricing-data-analytics-amsterdam-481598",
+    "title": "Werkstudent Pricing & Data Analytics",
+    "description": "Wil je tijdens je studie ervaring opdoen met data, modellen en financiële analyses in de pensioen- en verzekeringswereld? Als Werkstudent Pricing &amp; Profitability help je het team om pricingprocessen efficiënter te maken en analyses makkelijker te herhalen.Wat je over ons moet weten?Wij zijn Athora Netherlands, een ",
+    "link": "https://www.arbeitnow.nl/jobs/companies/athora-netherlands/werkstudent-pricing-data-analytics-amsterdam-481598",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "python",
+      "sql"
+    ],
+    "posted_at": "1h ago",
+    "posted_ts": 1798569092000,
+    "budget": "Not specified",
+    "client_country": "Amsterdam, Noord-Holland, Nederland",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Amsterdam, Noord-Holland, Nederland",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-marketing-intern-80-100-zurich-308729",
+    "title": "Marketing Intern (80-100%)",
+    "description": "We are looking for a Marketing Intern for 9-12 months to support marketing across all brands of the Swiss Startup Association: SSA, Startup Nights, and Founded.About usThe Swiss Startup Association (SSA) is the national umbrella organization and the voice of Swiss startups. As a sector-independent non-profit, we give s",
+    "link": "https://www.arbeitnow.ch/jobs/companies/swiss-startup-association/marketing-intern-80-100-zurich-308729",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "canva"
+    ],
+    "posted_at": "2h ago",
+    "posted_ts": 1798567237000,
+    "budget": "Not specified",
+    "client_country": "Zürich",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Zürich",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "jobicy-173174",
+    "title": "C++ Developer",
+    "description": "Responsibilities • Implement high-quality software security and data protection solutions • Research and suggest the best way to implement business requirements • Identify improvements in existing architecture and legacy code to continuously refine and evolve the product • Enhance software delivery and quality througho",
+    "link": "https://jobicy.com/jobs/173174-c-developer",
+    "source": "Jobicy",
+    "matched_skills": [
+      "c",
+      "c++"
+    ],
+    "posted_at": "3h ago",
+    "posted_ts": 1798563049000,
+    "budget": "Not specified",
+    "client_country": "Romania",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Romania",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-manufacturing-industrialization-engineer-lausanne-435560",
+    "title": "Manufacturing & Industrialization Engineer",
+    "description": "About coprodAt coprod, we're developing a complete ecosystem of robotic components, including actuators, gearboxes, sensors, power systems, and embedded electronics.We're looking for a Manufacturing &amp; Industrialization Engineer to bring our products from prototype to volume production, ensuring manufacturing qualit",
+    "link": "https://www.arbeitnow.ch/jobs/companies/coprod/manufacturing-industrialization-engineer-lausanne-435560",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "prototyping",
+      "embedded"
+    ],
+    "posted_at": "4h ago",
+    "posted_ts": 1798558819000,
+    "budget": "Not specified",
+    "client_country": "Lausanne",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Lausanne",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-remote-security-solutions-engineer-180435",
+    "title": "Security Solutions Engineer",
+    "description": "Summary of the RoleMaze is building AI-native vulnerability management. Our agents investigate each finding the way a senior security engineer would, and give security teams a short, validated list of what's actually exploitable. We sell two products: Maze Cloud, for vulnerabilities across cloud infrastructure, and Maz",
+    "link": "https://www.arbeitnow.co.uk/jobs/companies/mazehq/remote-security-solutions-engineer-180435",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "aws"
+    ],
+    "posted_at": "4h ago",
+    "posted_ts": 1798558818000,
+    "budget": "Not specified",
+    "client_country": "Remote (UK)",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
     "id": "arbeitnow-working-student-ai-engineering-amsterdam-362359",
     "title": "Working Student (AI Engineering)",
     "description": "The engine only matters once it runs, including our ownSince 2018, Enjins has been building high-performance engines: production-grade ML systems, data infrastructure, and agentic AI, engineered by our AI Engineers from architecture to implementation. Real systems that ship, not slideware.We build them for energy &amp;",
