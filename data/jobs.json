@@ -1,5 +1,89 @@
 [
   {
+    "id": "arbeitnow-credit-risk-data-analyst-hoofddorp-256148",
+    "title": "Credit Risk Data Analyst",
+    "description": "Wil jij met data en scherpe analyses bijdragen aan slimme kredietbeslissingen binnen een snelgroeiende organisatie? Krijg jij energie van het vertalen van complexe risico's naar heldere inzichten en wil je impact maken op het snijvlak van data, business en regelgeving? Stap in en versnel mee bij Hiltermann Lease als Cr",
+    "link": "https://www.arbeitnow.nl/jobs/companies/hiltermann-lease-bv/credit-risk-data-analyst-hoofddorp-256148",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "python",
+      "sql"
+    ],
+    "posted_at": "3h ago",
+    "posted_ts": 1798633896000,
+    "budget": "Not specified",
+    "client_country": "Hoofddorp, Noord-Holland, Nederland",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Hoofddorp, Noord-Holland, Nederland",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-werkstudent-ki-prozessautomatisierung-teilzeit-hannover-453163",
+    "title": "Werkstudent KI & Prozessautomatisierung (m/w/d) | Teilzeit",
+    "description": "Kaffee kochen kann die Maschine. Du bringst ihr den Rest bei.Du studierst und willst KI nicht nur in der Vorlesung sehen? Bei uns setzt du KI-Prozesse mit um, die am nächsten Tag schon genutzt werden. Mit echten Aufgaben, kurzen Wegen und viel Raum für eigene Ideen.Die IT-Nunweiler GmbH ist ein Systemhaus für Cyber Sec",
+    "link": "https://www.arbeitnow.com/jobs/companies/it-nunweiler-gmbh/werkstudent-ki-prozessautomatisierung-teilzeit-hannover-453163",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "python",
+      "javascript",
+      "n8n"
+    ],
+    "posted_at": "3h ago",
+    "posted_ts": 1798633888000,
+    "budget": "Not specified",
+    "client_country": "Hannover, Niedersachsen, Deutschland",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Hannover, Niedersachsen, Deutschland",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "jobicy-173452",
+    "title": "Data Engineer",
+    "description": "ABOUT THE PYTHON DATA ENGINEER ROLE: We are looking for a skilled Python Data Engineer to join our team and work on building high-performance applications and scalable data solutions. In this role, you will be responsible for designing, developing, and maintaining robust Python-based applications, optimizing data pipel",
+    "link": "https://jobicy.com/jobs/173452-data-engineer-2",
+    "source": "Jobicy",
+    "matched_skills": [
+      "python"
+    ],
+    "posted_at": "5h ago",
+    "posted_ts": 1798629383000,
+    "budget": "Not specified",
+    "client_country": "APAC",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-software-engineer-net-woerden-213896",
+    "title": "Software Engineer (.NET)",
+    "description": "Your MissionAs a Software Engineer at CCS, you'll play a key role in our modernization journey—bridging legacy systems with future-ready solutions. You’ll help deliver innovative, high-quality software that transforms how our clients operate. Modernization is not just about adopting new technologies—it’s about continuo",
+    "link": "https://www.arbeitnow.nl/jobs/companies/ccs-connects/software-engineer-net-woerden-213896",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "docker",
+      "ci/cd"
+    ],
+    "posted_at": "6h ago",
+    "posted_ts": 1798624318000,
+    "budget": "Not specified",
+    "client_country": "Woerden, Utrecht, Nederland",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Woerden, Utrecht, Nederland",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
     "id": "arbeitnow-account-executive-mid-market-eur60-120k-ote-uncapped-bspce-paris-482899",
     "title": "Account Executive - Mid-Market - €60-120K OTE uncapped + BSPCE",
     "description": "Our team shared’s mission is deploy AI agents to transform how patients and doctors connectWe believe healthcare shouldn’t be defined by missed calls, endless waiting lines, and overwhelmed staff. Patients and professionals deserve better.Vocca builds AI voice agents that answer every call instantly, schedule and resch",
@@ -311,6 +395,32 @@
     "is_freelance": true,
     "region_locked": true,
     "region_note": "Romania",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "rok-1139578",
+    "title": "Founding Software Engineer",
+    "description": "About NeuroscaleNeuroscale is building Arbi, the AI recruiting platform: one system for an entire talent organization, from first touch to hired. Jobs and career pages, applications, sourcing and contact enrichment, sequences, interviews and AI interviews, meetings and a notetaker, all run by AI agents that work across",
+    "link": "https://remoteOK.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578",
+    "source": "RemoteOK",
+    "matched_skills": [
+      "javascript",
+      "typescript",
+      "react",
+      "next.js",
+      "redis",
+      "llm",
+      "ai agents"
+    ],
+    "posted_at": "1d ago",
+    "posted_ts": 1798560066000,
+    "budget": "$150000 - $200000 / yr",
+    "client_country": "Remote",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": false,
+    "region_note": "",
     "link_validated": true,
     "link_status": "DIRECT"
   },
