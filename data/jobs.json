@@ -1,5 +1,151 @@
 [
   {
+    "id": "arbeitnow-account-executive-mid-market-eur60-120k-ote-uncapped-bspce-paris-482899",
+    "title": "Account Executive - Mid-Market - €60-120K OTE uncapped + BSPCE",
+    "description": "Our team shared’s mission is deploy AI agents to transform how patients and doctors connectWe believe healthcare shouldn’t be defined by missed calls, endless waiting lines, and overwhelmed staff. Patients and professionals deserve better.Vocca builds AI voice agents that answer every call instantly, schedule and resch",
+    "link": "https://www.arbeitnow.fr/jobs/companies/vocca/account-executive-mid-market-eur60-120k-ote-uncapped-bspce-paris-482899",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "ai agents",
+      "notion",
+      "slack"
+    ],
+    "posted_at": "1h ago",
+    "posted_ts": 1798612816000,
+    "budget": "Not specified",
+    "client_country": "Paris",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Paris",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-infrastructure-tooling-observability-engineer-uk-gloucester-344023",
+    "title": "Infrastructure Tooling & Observability Engineer (UK)",
+    "description": "About UsWe’re a fast-growing GPU-as-a-Service provider, delivering scalable, high-performance compute infrastructure purpose-built for AI and HPC workloads. Operating across global data centres, we run mission-critical environments where uptime, throughput, and ultra-low latency are non-negotiable.Role OverviewWe are s",
+    "link": "https://www.arbeitnow.co.uk/jobs/companies/radiant/infrastructure-tooling-observability-engineer-uk-gloucester-344023",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "ci/cd",
+      "anomaly detection"
+    ],
+    "posted_at": "1h ago",
+    "posted_ts": 1798612814000,
+    "budget": "Not specified",
+    "client_country": "Gloucester",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "jobicy-173337",
+    "title": "Dedicated Linux Desktop & Devices Support Engineer, Singapore",
+    "description": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers include the world's leadin",
+    "link": "https://jobicy.com/jobs/173337-dedicated-linux-desktop-devices-support-engineer-singapore-3",
+    "source": "Jobicy",
+    "matched_skills": [
+      "linux"
+    ],
+    "posted_at": "4h ago",
+    "posted_ts": 1798604209000,
+    "budget": "Not specified",
+    "client_country": "Singapore",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-communications-test-engineer-ii-milton-keynes-united-kingdom-493037",
+    "title": "Communications Test Engineer II",
+    "description": "At&nbsp;CesiumAstro, we are developers and pioneers of out-of-the-box communication systems for satellites, UAVs, launch vehicles, and other space and airborne platforms. We take pride in our dynamic and cross-functional work environment, which allows us to learn, develop, and engage across our organization. If you are",
+    "link": "https://www.arbeitnow.co.uk/jobs/companies/cesiumastro/communications-test-engineer-ii-milton-keynes-united-kingdom-493037",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "python",
+      "linux",
+      "git",
+      "algorithms"
+    ],
+    "posted_at": "5h ago",
+    "posted_ts": 1798600084000,
+    "budget": "Not specified",
+    "client_country": "Milton Keynes, United Kingdom",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Milton Keynes, United Kingdom",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-stage-technicienne-mise-en-service-robotique-f-h-ajaccio-414510",
+    "title": "Stage - Technicien(ne) mise en service robotique (F/H)",
+    "description": "Chez Exotec, nous concevons des solutions robotiques d'automatisation d'entrepôts complètes, fiables et faciles à déployer. En tant que concepteur, fabricant et intégrateur de nos propres solutions, nous accompagnons certaines des plus grandes marques mondiales dans leur transition vers l'automatisation.Nos technologie",
+    "link": "https://www.arbeitnow.fr/jobs/companies/exotec/stage-technicienne-mise-en-service-robotique-f-h-ajaccio-414510",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "c"
+    ],
+    "posted_at": "6h ago",
+    "posted_ts": 1798597214000,
+    "budget": "Not specified",
+    "client_country": "Ajaccio, France",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Ajaccio, France",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "jobicy-173315",
+    "title": "LLM Engineer — Post-Training (Remote - Italy)",
+    "description": "Our Vision &amp; Products EverAI — Building the Future of AI Companionship One of the Top Largest &amp; Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and&hellip;",
+    "link": "https://jobicy.com/jobs/173315-llm-engineer-post-training-remote-italy-2",
+    "source": "Jobicy",
+    "matched_skills": [
+      "llm"
+    ],
+    "posted_at": "6h ago",
+    "posted_ts": 1798597059000,
+    "budget": "Not specified",
+    "client_country": "Italy,  Portugal",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Italy,  Portugal",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "jobicy-173311",
+    "title": "LLM Engineer — Post-Training (Remote - Spain)",
+    "description": "Our Vision &amp; Products EverAI — Building the Future of AI Companionship One of the Top Largest &amp; Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and&hellip;",
+    "link": "https://jobicy.com/jobs/173311-llm-engineer-post-training-remote-spain-2",
+    "source": "Jobicy",
+    "matched_skills": [
+      "llm"
+    ],
+    "posted_at": "6h ago",
+    "posted_ts": 1798597017000,
+    "budget": "Not specified",
+    "client_country": "Spain",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Spain",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
     "id": "arbeitnow-customer-engineering-partner-switzerland-487173",
     "title": "Customer Engineering Partner- Switzerland",
     "description": "&lt;h3&gt;&lt;strong&gt;About CoLab&lt;/strong&gt;&lt;/h3&gt; &lt;p&gt;At CoLab, we help mechanical engineering teams bring life-changing products to market years sooner.&lt;/p&gt; &lt;p&gt;We build AI for engineers designing cars, medical devices, and jet engines. Products this complex aren&#39;t sketched and sent to ",
@@ -17967,6 +18113,48 @@
     "posted_ts": 1796129716000,
     "budget": "Not specified",
     "client_country": "Paris",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "wwr-celonis-client-value-partner-electrical-industrial-manufacturing?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+    "title": "Celonis: Client Value Partner, Electrical &amp; Industrial Manufacturing",
+    "description": "&lt;p&gt; &lt;strong&gt;Headquarters:&lt;/strong&gt; Remote, US, Ohio &lt;/p&gt; &lt;div class=\"content-intro\"&gt;&lt;p&gt;Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital tw",
+    "link": "https://weworkremotely.com/remote-jobs/celonis-client-value-partner-electrical-industrial-manufacturing?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+    "source": "WeWorkRemotely",
+    "matched_skills": [
+      "c",
+      "ai agents"
+    ],
+    "posted_at": "29d ago",
+    "posted_ts": 1796104989000,
+    "budget": "Not specified",
+    "client_country": "Remote",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "wwr-coinbase-international-expansion-operations-associate?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+    "title": "Coinbase: International Expansion Operations Associate",
+    "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0161/9004/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt; &lt;p&gt; &lt;strong&gt;Headquarters:&lt;/strong&gt; Remote - UK &lt;/p&gt; &lt;div class=\"content-intro\"&gt;&lt;p&gt;Ready to do the most impactful work of your c",
+    "link": "https://weworkremotely.com/remote-jobs/coinbase-international-expansion-operations-associate?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+    "source": "WeWorkRemotely",
+    "matched_skills": [
+      "sql",
+      "ai agents"
+    ],
+    "posted_at": "29d ago",
+    "posted_ts": 1796104932000,
+    "budget": "Not specified",
+    "client_country": "Remote",
     "status": "Discovered",
     "is_freelance": false,
     "region_locked": false,
