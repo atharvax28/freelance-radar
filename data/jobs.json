@@ -1,5 +1,116 @@
 [
   {
+    "id": "arbeitnow-platform-quality-engineer-all-genders-berlin-87899",
+    "title": "Platform Quality Engineer (all genders)",
+    "description": "We are looking for a Platform Quality Engineer at JustPlay. As a Quality Engineer on the Platform side, you'll own quality engineering for our core app, which runs our games, live operations, and player rewards. You'll work closely with product managers, designers, and developers to build quality into every stage of pr",
+    "link": "https://www.arbeitnow.com/jobs/companies/justplay-gmbh/platform-quality-engineer-all-genders-berlin-87899",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "python",
+      "typescript",
+      "ci/cd",
+      "llm",
+      "ai agents"
+    ],
+    "posted_at": "2h ago",
+    "posted_ts": 1798677613000,
+    "budget": "Not specified",
+    "client_country": "Berlin (Hybrid)",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Berlin (Hybrid)",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-applikationsentwickler-zurich-151634",
+    "title": "Applikationsentwickler",
+    "description": "Für die Weiterentwicklung der Research-Landschaft bei einer Schweizer Bank suchen wir einen erfahrenen Java-Full-Stack-Entwickler. Das Investment Research liefert fundamentale Erkenntnisse für die Kundschaft und ist ein wesentlicher Teil der Wertschöpfungskette in Brokerage und Kapitalmarkt. Als Teil eines DevOps-Teams",
+    "link": "https://www.arbeitnow.ch/jobs/companies/callista-group-ag/applikationsentwickler-zurich-151634",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "typescript",
+      "sql",
+      "html5",
+      "node.js",
+      "git"
+    ],
+    "posted_at": "2h ago",
+    "posted_ts": 1798677094000,
+    "budget": "Not specified",
+    "client_country": "Zürich, Zürich, Switzerland",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Zürich, Zürich, Switzerland",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-remote-ingenieur-solutions-avant-vente-aix-en-provence-288448",
+    "title": "Ingénieur Solutions Avant-Vente",
+    "description": "Localisation : Île-de-France – TélétravailType de contrat : SalariéRémunération : Environ 120 000 € + package complet d’avantages sociaux et stock-options (selon l’expérience).Description du posteNous recherchons un Ingénieur Solutions Avant-Vente pour rejoindre une équipe internationale qui accompagne certaines des pl",
+    "link": "https://www.arbeitnow.fr/jobs/companies/ontarget-communications/remote-ingenieur-solutions-avant-vente-aix-en-provence-288448",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "git",
+      "aws",
+      "ci/cd"
+    ],
+    "posted_at": "5h ago",
+    "posted_ts": 1798666296000,
+    "budget": "Not specified",
+    "client_country": "Remote job",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-analytics-engineer-revenue-fabric-zaltbommel-407361",
+    "title": "Analytics Engineer – Revenue & Fabric (d/f/m)",
+    "description": "About CyclomediaCyclomedia is a global leader in geospatial data and intelligence. For more than four decades, we have captured the outside world at scale with high-accuracy 360° street-level imagery, LiDAR and AI-powered analytics, turning it into reliable digital representations of cities and infrastructure. Governme",
+    "link": "https://www.arbeitnow.nl/jobs/companies/cyclomedia-technology/analytics-engineer-revenue-fabric-zaltbommel-407361",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "python",
+      "sql"
+    ],
+    "posted_at": "5h ago",
+    "posted_ts": 1798666293000,
+    "budget": "Not specified",
+    "client_country": "Zaltbommel, Gelderland, Netherlands",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "jobicy-173561",
+    "title": "Cloud Field Engineer",
+    "description": "Help global companies embrace the latest private cloud infrastructure, Linux and cloud native operations, and open source applications. Our team applies expert insights to real-world customer problems, enabling the enterprise adoption of Linux Ubuntu, OpenStack, Kubernetes and a wide range of associated technology. Thi",
+    "link": "https://jobicy.com/jobs/173561-cloud-field-engineer-2",
+    "source": "Jobicy",
+    "matched_skills": [
+      "linux"
+    ],
+    "posted_at": "7h ago",
+    "posted_ts": 1798660224000,
+    "budget": "Not specified",
+    "client_country": "Anywhere",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
     "id": "arbeitnow-product-support-specialist-talent-pool-munich-463143",
     "title": "Product Support Specialist (Talent Pool)",
     "description": "Remote - Germany, Austria, Poland, the UK or Turkey. C1 or C2 English is essential; German is a plus. Before you apply: this is a talent poolWe don’t have an open seat for this role today. We’ve recently hired for our Product Support team, and as our customer base grows, we expect to need another person. That could be ",
