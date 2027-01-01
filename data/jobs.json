@@ -1,5 +1,89 @@
 [
   {
+    "id": "arbeitnow-talent-people-ops-paris-298155",
+    "title": "Talent & People Ops",
+    "description": "At Parallel, we build AI agents that run hospitals' hardest workflowsWe build a platform of AI agents that take on the complex, repetitive workflows clogging hospitals, so doctors and staff can get back to patients.Our agents work directly on the systems hospitals already run, without heavy integration projects. That's",
+    "link": "https://www.arbeitnow.fr/jobs/companies/parallel/talent-people-ops-paris-298155",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "ai agents"
+    ],
+    "posted_at": "5h ago",
+    "posted_ts": 1798785611000,
+    "budget": "Not specified",
+    "client_country": "Paris",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Paris",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-remote-strategic-customer-success-partner-coach-france-275247",
+    "title": "Strategic Customer Success Partner Coach - France",
+    "description": "Introduction to the Team &amp; Role As a Client Success Partner Coach (or CSP Coach), you will own the most critical customers in France and support, mentor and guide the CSPs that manage them. The Client Success Partners are guiding the learning and development strategies of our customers&nbsp; through the 360Learning",
+    "link": "https://www.arbeitnow.fr/jobs/companies/360learning/remote-strategic-customer-success-partner-coach-france-275247",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "c"
+    ],
+    "posted_at": "5h ago",
+    "posted_ts": 1798783649000,
+    "budget": "Not specified",
+    "client_country": "Paris, Remote",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-software-frontend-engineer-payment-lifecycle-paris-or-full-remote-france-116480",
+    "title": "Software Frontend Engineer - Payment Lifecycle (Paris or Full Remote France)",
+    "description": "🧡 About AlmaAt Alma, we believe sustainable commerce depends on fair, well‑balanced trade. Because finance plays a pivotal role in business, our mission is to put it back in its rightful place - serving merchants and consumers. Our installment and deferred payment solutions help merchants boost sales by 20% or more, i",
+    "link": "https://www.arbeitnow.fr/jobs/companies/alma/software-frontend-engineer-payment-lifecycle-paris-or-full-remote-france-116480",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "typescript",
+      "react",
+      "figma",
+      "design systems",
+      "notion"
+    ],
+    "posted_at": "8h ago",
+    "posted_ts": 1798774816000,
+    "budget": "Not specified",
+    "client_country": "Paris",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Paris",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-sales-development-representative-all-genders-switzerland-zurich-189537",
+    "title": "Sales Development Representative (all genders) - Switzerland",
+    "description": "Wemolo ist Service- und Innovationsführer bei der Entwicklung der digitalen Infrastruktur für die nächste Generation von Parkraum und Immobilien. Mit mehr als 4.500 bewirtschafteten Parkflächen in Europa sind wir bereits international aktiv und seit 2022 auch in der Schweiz.Als Sales Development Representative (all gen",
+    "link": "https://www.arbeitnow.ch/jobs/companies/wemolo/sales-development-representative-all-genders-switzerland-zurich-189537",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "c"
+    ],
+    "posted_at": "8h ago",
+    "posted_ts": 1798774815000,
+    "budget": "Not specified",
+    "client_country": "Zurich, Switzerland",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
     "id": "arbeitnow-forward-deployed-engineer-emerging-enterprise-dnb-london-19002",
     "title": "Forward Deployed Engineer - Emerging Enterprise & DNB",
     "description": "&lt;p&gt;CSQ327R39&lt;/p&gt; &lt;p&gt;As a Forward Deployed Engineer (FDE) for the Emerging Enterprise &amp;amp; Digital Natives business in EMEA. you will work with customers to build and productionize solutions to their data &amp;amp; AI challenges using the Databricks platform. You will own the architecture, lead de",
@@ -664,6 +748,26 @@
     "posted_ts": 1798699215000,
     "budget": "Not specified",
     "client_country": "Remote - Germany",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "rok-1139614",
+    "title": "Account Executive, Commercial - Private Equity",
+    "description": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 2",
+    "link": "https://remoteOK.com/remote-jobs/remote-account-executive-commercial-private-equity-zscaler-1139614",
+    "source": "RemoteOK",
+    "matched_skills": [
+      "c"
+    ],
+    "posted_at": "1d ago",
+    "posted_ts": 1798695126000,
+    "budget": "Not specified",
+    "client_country": "US Only",
     "status": "Discovered",
     "is_freelance": false,
     "region_locked": false,
@@ -18359,6 +18463,29 @@
     "link_status": "DIRECT"
   },
   {
+    "id": "wwr-snowflake-solution-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+    "title": "Snowflake: Solution Engineer",
+    "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0171/7473/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt; &lt;p&gt; &lt;strong&gt;Headquarters:&lt;/strong&gt; AR-Argentina-Remote &lt;/p&gt; &lt;p&gt;At Snowflake, we are powering the era of the agentic enterprise. To us",
+    "link": "https://weworkremotely.com/remote-jobs/snowflake-solution-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+    "source": "WeWorkRemotely",
+    "matched_skills": [
+      "python",
+      "sql",
+      "etl",
+      "ai agents"
+    ],
+    "posted_at": "28d ago",
+    "posted_ts": 1796301625000,
+    "budget": "Not specified",
+    "client_country": "Remote",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
     "id": "arbeitnow-gtm-associate-london-26081",
     "title": "GTM Associate",
     "description": "In just over two years, we’ve gone from 0 to over 900 customers, succeeding where many have tried and failed before. We’re now on the hunt for a brilliant all-rounder who wants to make an enormous impact on Spruce’s growth trajectory as we add thousands of installers over the next 18 months. You’ll work on marketing, c",
@@ -18482,6 +18609,26 @@
     "client_country": "Remote",
     "status": "Discovered",
     "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "wwr-reddit-full-stack-software-engineer-signals?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+    "title": "Reddit: Full-Stack Software Engineer, Signals",
+    "description": "&lt;img src=\"https://we-work-remotely.imgix.net/logos/0171/6946/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" /&gt; &lt;p&gt; &lt;strong&gt;Headquarters:&lt;/strong&gt; Remote - United States &lt;/p&gt; &lt;div class=\"content-intro\"&gt;&lt;div class=\"c-message_kit__blocks c-mess",
+    "link": "https://weworkremotely.com/remote-jobs/reddit-full-stack-software-engineer-signals?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+    "source": "WeWorkRemotely",
+    "matched_skills": [
+      "c"
+    ],
+    "posted_at": "29d ago",
+    "posted_ts": 1796277835000,
+    "budget": "Not specified",
+    "client_country": "Remote",
+    "status": "Discovered",
+    "is_freelance": true,
     "region_locked": false,
     "region_note": "",
     "link_validated": true,
