@@ -1,5 +1,138 @@
 [
   {
+    "id": "arbeitnow-forward-deployed-engineer-emerging-enterprise-dnb-london-19002",
+    "title": "Forward Deployed Engineer - Emerging Enterprise & DNB",
+    "description": "&lt;p&gt;CSQ327R39&lt;/p&gt; &lt;p&gt;As a Forward Deployed Engineer (FDE) for the Emerging Enterprise &amp;amp; Digital Natives business in EMEA. you will work with customers to build and productionize solutions to their data &amp;amp; AI challenges using the Databricks platform. You will own the architecture, lead de",
+    "link": "https://www.arbeitnow.co.uk/jobs/companies/databricks/forward-deployed-engineer-emerging-enterprise-dnb-london-19002",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "python",
+      "javascript",
+      "typescript",
+      "aws",
+      "ci/cd",
+      "mlops"
+    ],
+    "posted_at": "2h ago",
+    "posted_ts": 1798764922000,
+    "budget": "Not specified",
+    "client_country": "London",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-founding-account-executive-dach-germany-376043",
+    "title": "Founding Account Executive (DACH)",
+    "description": "About UsCondukt is the next-generation compliance platform for financial services, offering an agentic solution powered by real-time data for business identity.Always-on and policy-aware, Condukt enables financial institutions and fintechs to gain actionable insights into business verification - unlocking growth, incre",
+    "link": "https://www.arbeitnow.com/jobs/companies/condukt/founding-account-executive-dach-germany-376043",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "c"
+    ],
+    "posted_at": "2h ago",
+    "posted_ts": 1798764010000,
+    "budget": "Not specified",
+    "client_country": "Germany",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Germany",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-founding-account-executive-france-paris-302474",
+    "title": "Founding Account Executive (France)",
+    "description": "About UsCondukt is the next-generation compliance platform for financial services, offering an agentic solution powered by real-time data for business identity.Always-on and policy-aware, Condukt enables financial institutions and fintechs to gain actionable insights into business verification - unlocking growth, incre",
+    "link": "https://www.arbeitnow.fr/jobs/companies/condukt/founding-account-executive-france-paris-302474",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "c"
+    ],
+    "posted_at": "2h ago",
+    "posted_ts": 1798764010000,
+    "budget": "Not specified",
+    "client_country": "Paris",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Paris",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-remote-data-analytics-engineer-bonn-237718",
+    "title": "Data Analytics Engineer (m/w/d)",
+    "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktuell suchen wir für einen unserer Kunden einen Data Analytics",
+    "link": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-data-analytics-engineer-bonn-237718",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "python",
+      "postgresql",
+      "numpy",
+      "etl",
+      "linux",
+      "ci/cd",
+      "anomaly detection"
+    ],
+    "posted_at": "3h ago",
+    "posted_ts": 1798763514000,
+    "budget": "Not specified",
+    "client_country": "Homeoffice",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Homeoffice",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-274944",
+    "title": "Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d)",
+    "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktuell suchen wir für einen unserer Kunden eine:n Cloud DevSecO",
+    "link": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-274944",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "python",
+      "linux",
+      "ci/cd"
+    ],
+    "posted_at": "3h ago",
+    "posted_ts": 1798763514000,
+    "budget": "Not specified",
+    "client_country": "Homeoffice",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Homeoffice",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-working-student-business-development-pre-sales-support-hamburg-364010",
+    "title": "Working Student Business Development / Pre-Sales Support (m/f/d)",
+    "description": "About NetlightNetlight delivers premium IT consulting services across industries, standing out for our product- and technology-independent expertise. Our network of over 2000 role-models empowers aspiring digital leaders to excel in business-critical IT projects. Recognized as a top employer and for our commitment to d",
+    "link": "https://www.arbeitnow.com/jobs/companies/netlight/working-student-business-development-pre-sales-support-hamburg-364010",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "aws"
+    ],
+    "posted_at": "3h ago",
+    "posted_ts": 1798762168000,
+    "budget": "Not specified",
+    "client_country": "Hamburg",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Hamburg",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
     "id": "arbeitnow-business-operations-assistant-all-genders-ai-management-support-stuttgart-hybrid-391709",
     "title": "Business Operations Assistant (all genders) – AI & Management Support",
     "description": "WelcomeDo you enjoy keeping track of things, bringing structure to complex processes, and ensuring that tasks are consistently moved forward? Then INVENSITY is the perfect place for you!As an Executive Business Assistant, you’ll support the leadership of our Business Development Department and actively help shape the o",
@@ -17,6 +150,27 @@
     "is_freelance": true,
     "region_locked": true,
     "region_note": "Stuttgart (Hybrid)",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-werkstudent-oder-pflichtpraktikant-im-bereich-softwareentwicklung-home-office-30851",
+    "title": "Werkstudent oder Pflichtpraktikant (m/w/d) im Bereich Softwareentwicklung",
+    "description": "KurzbeschreibungUnser Entwicklungsteam bietet ein Pflichtpraktikum im Bereich der Softwareentwicklung an. Alternativ kannst Du uns als Werkstudent (m/w/d) bis zu 20 Stunden pro Woche unterstützen. Du hast die Möglichkeit, vollständig remote oder an unserem Standort in Konstanz zu arbeiten.Deine Rolle in unserem TeamDu ",
+    "link": "https://www.arbeitnow.co.uk/jobs/companies/johner-institut-gmbh/werkstudent-oder-pflichtpraktikant-im-bereich-softwareentwicklung-home-office-30851",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "javascript",
+      "react"
+    ],
+    "posted_at": "6h ago",
+    "posted_ts": 1798752756000,
+    "budget": "Not specified",
+    "client_country": "Home Office",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Home Office",
     "link_validated": true,
     "link_status": "DIRECT"
   },
@@ -694,6 +848,26 @@
     "is_freelance": true,
     "region_locked": true,
     "region_note": "Zürich, Zürich, Switzerland",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "rok-1139609",
+    "title": "Registered Dietitian",
+    "description": "Location: Remote, United StatesHours: Full-time (30â35 hours/week). Looking for part-time?Compensation: $62,400â$88,400*Â About NabiAt Nabi, weâre making weight-inclusive, trauma-informed nutrition care accessible to all. We support patients with a wide range of nutrition needs.Join an exceptional clinical team t",
+    "link": "https://remoteOK.com/remote-jobs/remote-registered-dietitian-nabi-1139609",
+    "source": "RemoteOK",
+    "matched_skills": [
+      "rds"
+    ],
+    "posted_at": "1d ago",
+    "posted_ts": 1798675214000,
+    "budget": "$65000 - $90000 / yr",
+    "client_country": "Shreveport",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "Shreveport",
     "link_validated": true,
     "link_status": "DIRECT"
   },
