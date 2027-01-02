@@ -1,5 +1,47 @@
 [
   {
+    "id": "arbeitnow-copywriter-berlin-15548",
+    "title": "Copywriter",
+    "description": "As a Copywriter (m/w/d), you will own the words behind PERGOLUX campaigns across our global markets, writing and editing copy for Meta, Google, email, and web that turns product benefits into clear, persuasive messaging. You will shape headlines, product descriptions, campaign concepts, and calls to action, adapting to",
+    "link": "https://www.arbeitnow.com/jobs/companies/pergolux/copywriter-berlin-15548",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "c",
+      "figma",
+      "canva"
+    ],
+    "posted_at": "3h ago",
+    "posted_ts": 1798861234000,
+    "budget": "Not specified",
+    "client_country": "Berlin | Global Team",
+    "status": "Discovered",
+    "is_freelance": false,
+    "region_locked": false,
+    "region_note": "",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
+    "id": "arbeitnow-account-management-analyst-london-440979",
+    "title": "Account Management Analyst",
+    "description": "Who is AtominvestAtominvest is AI for private markets operations. We give private equity, private credit and growth investors one platform for their investor and portfolio data, with AI built in and open to their own models. We handle the data and reporting, so their teams can focus on judgement and LP relationships.Th",
+    "link": "https://www.arbeitnow.co.uk/jobs/companies/atominvest/account-management-analyst-london-440979",
+    "source": "Arbeitnow",
+    "matched_skills": [
+      "ai agents"
+    ],
+    "posted_at": "6h ago",
+    "posted_ts": 1798850420000,
+    "budget": "Not specified",
+    "client_country": "London",
+    "status": "Discovered",
+    "is_freelance": true,
+    "region_locked": true,
+    "region_note": "London",
+    "link_validated": true,
+    "link_status": "DIRECT"
+  },
+  {
     "id": "arbeitnow-remote-account-executive-dach-munich-98880",
     "title": "Account Executive DACH",
     "description": "🌍 We’re building self-securing software.The world is changing; AI has made finding vulnerabilities cheap for attackers and defenders alike. The advantage now goes to whoever fixes fastest. Aikido finds, verifies, fixes and deploys autonomously, so defenders stay ahead and builders get back to building. That’s self-sec",
